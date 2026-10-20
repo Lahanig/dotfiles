@@ -29,16 +29,16 @@
               "Value": 0.5
             },
             {
-              "Property": "extraFrames",
-              "Value": true
-            },
-            {
               "Property": "loggingEnabled",
               "Value": false
             },
             {
               "Property": "Frequency",
-              "Value": 1000.0
+              "Value": 700.0
+            },
+            {
+              "Property": "extraFrames",
+              "Value": false
             }
           ],
           "Enable": true
@@ -88,7 +88,7 @@
             },
             {
               "Property": "Frequency",
-              "Value": 1000.0
+              "Value": 700.0
             }
           ],
           "Enable": true

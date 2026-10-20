@@ -1,0 +1,4 @@
+#!/bin/bash
+
+exec /home/kaibi/projects/C#/rizumu/artifacts/linux-x64/native/publish/rizumu/release_linux-x64/rizumu
+
