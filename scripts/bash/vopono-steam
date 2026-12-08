@@ -1,0 +1,32 @@
+#!/usr/bin/env bash
+# Запускает команду Steam внутри AmneziaWG (WARP) через vopono.
+#
+# Steam передаёт игру и её аргументы отдельными словами, а vopono 1.x
+# ожидает одну строку с командой приложения. Поэтому собираем аргументы
+# в одну корректно закавыченную строку и передаём её vopono.
+#
+# Использование в параметрах запуска Steam:
+#   /home/memtim/.local/bin/vopono-steam %command%
+
+set -euo pipefail
+
+CONF="/home/kaibi/Downloads/WARP.conf"
+
+if (($# == 0)); then
+  echo "usage: ${0##*/} <command> [args...]" >&2
+  exit 2
+fi
+
+# Экранирование одного аргумента для POSIX-shell (как shlex.quote).
+quote_arg() {
+  local s=$1
+  s=${s//\'/\'\\\'\'}
+  printf "'%s'" "$s"
+}
+
+cmd=""
+for arg in "$@"; do
+  cmd+="$(quote_arg "$arg") "
+done
+
+exec /usr/bin/vopono exec --protocol AmneziaWG --custom "$CONF" "$cmd"

@@ -1,6 +1,6 @@
 [
 {
-  "Time": "2026-09-22T01:15:49.3705705+03:00",
+  "Time": "2026-12-06T22:18:44.8031602+03:00",
   "Group": "Plugin",
   "Message": "Loading plugin 'Reconstructor'",
   "StackTrace": null,
@@ -8,7 +8,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.381913+03:00",
+  "Time": "2026-12-06T22:18:44.8149962+03:00",
   "Group": "Plugin",
   "Message": "Loading plugin 'DevocubFilters'",
   "StackTrace": null,
@@ -16,7 +16,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3828515+03:00",
+  "Time": "2026-12-06T22:18:44.8160273+03:00",
   "Group": "Plugin",
   "Message": "Loading plugin 'Temporal Resampler'",
   "StackTrace": null,
@@ -24,7 +24,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3854747+03:00",
+  "Time": "2026-12-06T22:18:44.8238121+03:00",
   "Group": "Detect",
   "Message": "Searching for tablets...",
   "StackTrace": null,
@@ -32,7 +32,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3946278+03:00",
+  "Time": "2026-12-06T22:18:44.8316813+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Acepen AP1060'",
   "StackTrace": null,
@@ -40,7 +40,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3956445+03:00",
+  "Time": "2026-12-06T22:18:44.8325954+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Acepen AP906'",
   "StackTrace": null,
@@ -48,7 +48,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3956882+03:00",
+  "Time": "2026-12-06T22:18:44.832619+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Adesso Cybertablet K8'",
   "StackTrace": null,
@@ -56,7 +56,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3957022+03:00",
+  "Time": "2026-12-06T22:18:44.832624+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Artisul A1201'",
   "StackTrace": null,
@@ -64,7 +64,15 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3957129+03:00",
+  "Time": "2026-12-06T22:18:44.8326301+03:00",
+  "Group": "Detect",
+  "Message": "Searching for tablet 'Artisul A801'",
+  "StackTrace": null,
+  "Level": 0,
+  "Notification": false
+},
+{
+  "Time": "2026-12-06T22:18:44.832634+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Artisul AP604'",
   "StackTrace": null,
@@ -72,7 +80,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3957212+03:00",
+  "Time": "2026-12-06T22:18:44.832638+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Artisul D16 Pro'",
   "StackTrace": null,
@@ -80,7 +88,15 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3957302+03:00",
+  "Time": "2026-12-06T22:18:44.8326418+03:00",
+  "Group": "Detect",
+  "Message": "Searching for tablet 'Artisul D16'",
+  "StackTrace": null,
+  "Level": 0,
+  "Notification": false
+},
+{
+  "Time": "2026-12-06T22:18:44.8326459+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Artisul D22S'",
   "StackTrace": null,
@@ -88,7 +104,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3957386+03:00",
+  "Time": "2026-12-06T22:18:44.8326497+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Artisul M0610 Pro'",
   "StackTrace": null,
@@ -96,7 +112,15 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3957525+03:00",
+  "Time": "2026-12-06T22:18:44.8326572+03:00",
+  "Group": "Detect",
+  "Message": "Searching for tablet 'Artisul M0610'",
+  "StackTrace": null,
+  "Level": 0,
+  "Notification": false
+},
+{
+  "Time": "2026-12-06T22:18:44.832661+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Bosto BT-12HD'",
   "StackTrace": null,
@@ -104,7 +128,15 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3957608+03:00",
+  "Time": "2026-12-06T22:18:44.8326667+03:00",
+  "Group": "Detect",
+  "Message": "Searching for tablet 'Fansjoy FJ-S1'",
+  "StackTrace": null,
+  "Level": 0,
+  "Notification": false
+},
+{
+  "Time": "2026-12-06T22:18:44.8326707+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'FlooGoo FMA100'",
   "StackTrace": null,
@@ -112,7 +144,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3958343+03:00",
+  "Time": "2026-12-06T22:18:44.8326743+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Gaomon 1060 Pro'",
   "StackTrace": null,
@@ -120,7 +152,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3958602+03:00",
+  "Time": "2026-12-06T22:18:44.8326841+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Gaomon GM116HD'",
   "StackTrace": null,
@@ -128,7 +160,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3958689+03:00",
+  "Time": "2026-12-06T22:18:44.8326883+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Gaomon GM156HD'",
   "StackTrace": null,
@@ -136,7 +168,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.395878+03:00",
+  "Time": "2026-12-06T22:18:44.8326921+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Gaomon M106K Pro'",
   "StackTrace": null,
@@ -144,7 +176,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.395889+03:00",
+  "Time": "2026-12-06T22:18:44.8326974+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Gaomon M106K'",
   "StackTrace": null,
@@ -152,7 +184,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3958966+03:00",
+  "Time": "2026-12-06T22:18:44.8327015+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Gaomon M10K Pro'",
   "StackTrace": null,
@@ -160,7 +192,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3959079+03:00",
+  "Time": "2026-12-06T22:18:44.8327073+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Gaomon M10K'",
   "StackTrace": null,
@@ -168,7 +200,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3959198+03:00",
+  "Time": "2026-12-06T22:18:44.8327131+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Gaomon M1220'",
   "StackTrace": null,
@@ -176,7 +208,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3959279+03:00",
+  "Time": "2026-12-06T22:18:44.8327168+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Gaomon M1230'",
   "StackTrace": null,
@@ -184,7 +216,15 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3959395+03:00",
+  "Time": "2026-12-06T22:18:44.8327225+03:00",
+  "Group": "Detect",
+  "Message": "Searching for tablet 'Gaomon M5 V2'",
+  "StackTrace": null,
+  "Level": 0,
+  "Notification": false
+},
+{
+  "Time": "2026-12-06T22:18:44.8327262+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Gaomon M5'",
   "StackTrace": null,
@@ -192,7 +232,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3959486+03:00",
+  "Time": "2026-12-06T22:18:44.8327299+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Gaomon M6'",
   "StackTrace": null,
@@ -200,7 +240,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3959608+03:00",
+  "Time": "2026-12-06T22:18:44.8327358+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Gaomon M7'",
   "StackTrace": null,
@@ -208,7 +248,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.39597+03:00",
+  "Time": "2026-12-06T22:18:44.8327397+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Gaomon M8 (Variant 2)'",
   "StackTrace": null,
@@ -216,7 +256,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3959788+03:00",
+  "Time": "2026-12-06T22:18:44.8327434+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Gaomon M8'",
   "StackTrace": null,
@@ -224,7 +264,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3959878+03:00",
+  "Time": "2026-12-06T22:18:44.8327477+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Gaomon PD1161'",
   "StackTrace": null,
@@ -232,7 +272,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3959973+03:00",
+  "Time": "2026-12-06T22:18:44.8327515+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Gaomon PD1320'",
   "StackTrace": null,
@@ -240,7 +280,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3960058+03:00",
+  "Time": "2026-12-06T22:18:44.8327553+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Gaomon PD156 Pro'",
   "StackTrace": null,
@@ -248,7 +288,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3960146+03:00",
+  "Time": "2026-12-06T22:18:44.8327591+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Gaomon PD1560'",
   "StackTrace": null,
@@ -256,7 +296,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3960231+03:00",
+  "Time": "2026-12-06T22:18:44.8327632+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Gaomon PD1561'",
   "StackTrace": null,
@@ -264,7 +304,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3960307+03:00",
+  "Time": "2026-12-06T22:18:44.832767+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Gaomon PD2200'",
   "StackTrace": null,
@@ -272,7 +312,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3960415+03:00",
+  "Time": "2026-12-06T22:18:44.8327726+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Gaomon S56K'",
   "StackTrace": null,
@@ -280,7 +320,15 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3961091+03:00",
+  "Time": "2026-12-06T22:18:44.8327793+03:00",
+  "Group": "Detect",
+  "Message": "Searching for tablet 'Gaomon S620 (16K)'",
+  "StackTrace": null,
+  "Level": 0,
+  "Notification": false
+},
+{
+  "Time": "2026-12-06T22:18:44.8327837+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Gaomon S620'",
   "StackTrace": null,
@@ -288,7 +336,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3961226+03:00",
+  "Time": "2026-12-06T22:18:44.8327888+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Gaomon S630'",
   "StackTrace": null,
@@ -296,7 +344,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3961326+03:00",
+  "Time": "2026-12-06T22:18:44.8327927+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Gaomon S830'",
   "StackTrace": null,
@@ -304,7 +352,15 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3961469+03:00",
+  "Time": "2026-12-06T22:18:44.8327985+03:00",
+  "Group": "Detect",
+  "Message": "Searching for tablet 'Gaomon WH851'",
+  "StackTrace": null,
+  "Level": 0,
+  "Notification": false
+},
+{
+  "Time": "2026-12-06T22:18:44.8328023+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Genius G-Pen 560'",
   "StackTrace": null,
@@ -312,7 +368,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3961566+03:00",
+  "Time": "2026-12-06T22:18:44.8328155+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Genius G-Pen F509'",
   "StackTrace": null,
@@ -320,7 +376,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3961648+03:00",
+  "Time": "2026-12-06T22:18:44.8328197+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Genius i405x'",
   "StackTrace": null,
@@ -328,7 +384,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3961727+03:00",
+  "Time": "2026-12-06T22:18:44.8328234+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Genius i608x'",
   "StackTrace": null,
@@ -336,7 +392,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3961841+03:00",
+  "Time": "2026-12-06T22:18:44.8328288+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Huion 1060 Plus'",
   "StackTrace": null,
@@ -344,7 +400,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3961927+03:00",
+  "Time": "2026-12-06T22:18:44.8328325+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Huion 420'",
   "StackTrace": null,
@@ -352,7 +408,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3962035+03:00",
+  "Time": "2026-12-06T22:18:44.8328381+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Huion G10T'",
   "StackTrace": null,
@@ -360,7 +416,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3962114+03:00",
+  "Time": "2026-12-06T22:18:44.8328418+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Huion G930L'",
   "StackTrace": null,
@@ -368,7 +424,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3962199+03:00",
+  "Time": "2026-12-06T22:18:44.8328456+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Huion GC610'",
   "StackTrace": null,
@@ -376,7 +432,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3962318+03:00",
+  "Time": "2026-12-06T22:18:44.8328515+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Huion GT-156HD V2'",
   "StackTrace": null,
@@ -384,7 +440,15 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3962397+03:00",
+  "Time": "2026-12-06T22:18:44.8328554+03:00",
+  "Group": "Detect",
+  "Message": "Searching for tablet 'Huion GT-156HD'",
+  "StackTrace": null,
+  "Level": 0,
+  "Notification": false
+},
+{
+  "Time": "2026-12-06T22:18:44.8328591+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Huion GT-191 V2'",
   "StackTrace": null,
@@ -392,7 +456,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3962479+03:00",
+  "Time": "2026-12-06T22:18:44.8328636+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Huion GT-220 V2 (2048)'",
   "StackTrace": null,
@@ -400,7 +464,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3962571+03:00",
+  "Time": "2026-12-06T22:18:44.8328673+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Huion GT-220 V2'",
   "StackTrace": null,
@@ -408,7 +472,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3962655+03:00",
+  "Time": "2026-12-06T22:18:44.8328707+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Huion GT-221 Pro'",
   "StackTrace": null,
@@ -416,7 +480,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3962741+03:00",
+  "Time": "2026-12-06T22:18:44.8328744+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Huion GT-221'",
   "StackTrace": null,
@@ -424,7 +488,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3962831+03:00",
+  "Time": "2026-12-06T22:18:44.8328785+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Huion H1060P'",
   "StackTrace": null,
@@ -432,7 +496,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3962969+03:00",
+  "Time": "2026-12-06T22:18:44.832885+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Huion H1061P'",
   "StackTrace": null,
@@ -440,7 +504,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3963066+03:00",
+  "Time": "2026-12-06T22:18:44.8328893+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Huion H1161'",
   "StackTrace": null,
@@ -448,7 +512,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3963172+03:00",
+  "Time": "2026-12-06T22:18:44.8328944+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Huion H320M'",
   "StackTrace": null,
@@ -456,7 +520,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3963284+03:00",
+  "Time": "2026-12-06T22:18:44.8329001+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Huion H420'",
   "StackTrace": null,
@@ -464,7 +528,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3963371+03:00",
+  "Time": "2026-12-06T22:18:44.8329036+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Huion H420X'",
   "StackTrace": null,
@@ -472,7 +536,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3963478+03:00",
+  "Time": "2026-12-06T22:18:44.8329091+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Huion H430P'",
   "StackTrace": null,
@@ -480,7 +544,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3963647+03:00",
+  "Time": "2026-12-06T22:18:44.8329175+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Huion H580X'",
   "StackTrace": null,
@@ -488,7 +552,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3963772+03:00",
+  "Time": "2026-12-06T22:18:44.8329228+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Huion H610 Pro V2'",
   "StackTrace": null,
@@ -496,7 +560,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3963913+03:00",
+  "Time": "2026-12-06T22:18:44.8329295+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Huion H610 Pro V3'",
   "StackTrace": null,
@@ -504,7 +568,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3964025+03:00",
+  "Time": "2026-12-06T22:18:44.8329347+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Huion H610 Pro'",
   "StackTrace": null,
@@ -512,7 +576,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3964136+03:00",
+  "Time": "2026-12-06T22:18:44.8329403+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Huion H610X'",
   "StackTrace": null,
@@ -520,7 +584,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3964246+03:00",
+  "Time": "2026-12-06T22:18:44.8329455+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Huion H640P'",
   "StackTrace": null,
@@ -528,7 +592,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3964416+03:00",
+  "Time": "2026-12-06T22:18:44.8329545+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Huion H641P'",
   "StackTrace": null,
@@ -536,7 +600,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.39645+03:00",
+  "Time": "2026-12-06T22:18:44.8329582+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Huion H642'",
   "StackTrace": null,
@@ -544,7 +608,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3964617+03:00",
+  "Time": "2026-12-06T22:18:44.8329641+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Huion H690'",
   "StackTrace": null,
@@ -552,7 +616,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3964733+03:00",
+  "Time": "2026-12-06T22:18:44.8329698+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Huion H950P'",
   "StackTrace": null,
@@ -560,7 +624,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3964891+03:00",
+  "Time": "2026-12-06T22:18:44.8329778+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Huion H951P'",
   "StackTrace": null,
@@ -568,7 +632,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3964974+03:00",
+  "Time": "2026-12-06T22:18:44.832982+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Huion HC16 (Variant 2)'",
   "StackTrace": null,
@@ -576,7 +640,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3965053+03:00",
+  "Time": "2026-12-06T22:18:44.8329858+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Huion HC16'",
   "StackTrace": null,
@@ -584,7 +648,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3965168+03:00",
+  "Time": "2026-12-06T22:18:44.8329915+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Huion HS610'",
   "StackTrace": null,
@@ -592,7 +656,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3965287+03:00",
+  "Time": "2026-12-06T22:18:44.8329969+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Huion HS611'",
   "StackTrace": null,
@@ -600,7 +664,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3965383+03:00",
+  "Time": "2026-12-06T22:18:44.8330026+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Huion HS64'",
   "StackTrace": null,
@@ -608,7 +672,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.396552+03:00",
+  "Time": "2026-12-06T22:18:44.8330091+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Huion HS95'",
   "StackTrace": null,
@@ -616,7 +680,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3965606+03:00",
+  "Time": "2026-12-06T22:18:44.8330135+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Huion Kamvas 12'",
   "StackTrace": null,
@@ -624,7 +688,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3965699+03:00",
+  "Time": "2026-12-06T22:18:44.8330174+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Huion Kamvas 13 (Gen 3)'",
   "StackTrace": null,
@@ -632,7 +696,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3965786+03:00",
+  "Time": "2026-12-06T22:18:44.8330212+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Huion Kamvas 13'",
   "StackTrace": null,
@@ -640,7 +704,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3965873+03:00",
+  "Time": "2026-12-06T22:18:44.8330248+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Huion Kamvas 16 (2021)'",
   "StackTrace": null,
@@ -648,7 +712,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3965962+03:00",
+  "Time": "2026-12-06T22:18:44.8330294+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Huion Kamvas 16 (Gen 3)'",
   "StackTrace": null,
@@ -656,7 +720,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3966042+03:00",
+  "Time": "2026-12-06T22:18:44.833035+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Huion Kamvas 16'",
   "StackTrace": null,
@@ -664,7 +728,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3966124+03:00",
+  "Time": "2026-12-06T22:18:44.833039+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Huion Kamvas 20'",
   "StackTrace": null,
@@ -672,7 +736,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3966215+03:00",
+  "Time": "2026-12-06T22:18:44.8330427+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Huion Kamvas 22 Plus'",
   "StackTrace": null,
@@ -680,7 +744,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3966295+03:00",
+  "Time": "2026-12-06T22:18:44.8330466+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Huion Kamvas 22'",
   "StackTrace": null,
@@ -688,7 +752,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3966374+03:00",
+  "Time": "2026-12-06T22:18:44.8330511+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Huion Kamvas 24 Plus'",
   "StackTrace": null,
@@ -696,7 +760,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3966453+03:00",
+  "Time": "2026-12-06T22:18:44.8330548+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Huion Kamvas 24'",
   "StackTrace": null,
@@ -704,7 +768,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3966553+03:00",
+  "Time": "2026-12-06T22:18:44.8330586+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Huion Kamvas Pro 12'",
   "StackTrace": null,
@@ -712,7 +776,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.396666+03:00",
+  "Time": "2026-12-06T22:18:44.8330645+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Huion Kamvas Pro 13 (2.5k)'",
   "StackTrace": null,
@@ -720,7 +784,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3966751+03:00",
+  "Time": "2026-12-06T22:18:44.8330683+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Huion Kamvas Pro 13'",
   "StackTrace": null,
@@ -728,7 +792,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3966862+03:00",
+  "Time": "2026-12-06T22:18:44.8330735+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Huion Kamvas Pro 16 (2.5k)'",
   "StackTrace": null,
@@ -736,7 +800,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3966972+03:00",
+  "Time": "2026-12-06T22:18:44.8330791+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Huion Kamvas Pro 16 (4k)'",
   "StackTrace": null,
@@ -744,7 +808,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3967051+03:00",
+  "Time": "2026-12-06T22:18:44.833083+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Huion Kamvas Pro 16 Plus (4k)'",
   "StackTrace": null,
@@ -752,7 +816,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3967123+03:00",
+  "Time": "2026-12-06T22:18:44.8330873+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Huion Kamvas Pro 16 V2'",
   "StackTrace": null,
@@ -760,7 +824,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3967206+03:00",
+  "Time": "2026-12-06T22:18:44.833091+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Huion Kamvas Pro 16'",
   "StackTrace": null,
@@ -768,7 +832,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3967318+03:00",
+  "Time": "2026-12-06T22:18:44.8330961+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Huion Kamvas Pro 19 (4K)'",
   "StackTrace": null,
@@ -776,7 +840,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3967407+03:00",
+  "Time": "2026-12-06T22:18:44.8331006+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Huion Kamvas Pro 20'",
   "StackTrace": null,
@@ -784,7 +848,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3967491+03:00",
+  "Time": "2026-12-06T22:18:44.8331044+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Huion Kamvas Pro 22 (2019)'",
   "StackTrace": null,
@@ -792,7 +856,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3967566+03:00",
+  "Time": "2026-12-06T22:18:44.8331082+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Huion Kamvas Pro 24 (4K)'",
   "StackTrace": null,
@@ -800,7 +864,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3967644+03:00",
+  "Time": "2026-12-06T22:18:44.8331123+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Huion Kamvas Pro 24 (Gen 3)'",
   "StackTrace": null,
@@ -808,7 +872,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.396773+03:00",
+  "Time": "2026-12-06T22:18:44.8331161+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Huion Kamvas Pro 24'",
   "StackTrace": null,
@@ -816,7 +880,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.396782+03:00",
+  "Time": "2026-12-06T22:18:44.8331212+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Huion Kamvas Pro 27'",
   "StackTrace": null,
@@ -824,7 +888,15 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.39679+03:00",
+  "Time": "2026-12-06T22:18:44.8331255+03:00",
+  "Group": "Detect",
+  "Message": "Searching for tablet 'Huion KD200'",
+  "StackTrace": null,
+  "Level": 0,
+  "Notification": false
+},
+{
+  "Time": "2026-12-06T22:18:44.8331294+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Huion L310'",
   "StackTrace": null,
@@ -832,7 +904,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3967981+03:00",
+  "Time": "2026-12-06T22:18:44.833133+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Huion L610'",
   "StackTrace": null,
@@ -840,7 +912,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3968075+03:00",
+  "Time": "2026-12-06T22:18:44.8331372+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Huion New 1060 Plus (2048)'",
   "StackTrace": null,
@@ -848,7 +920,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3968183+03:00",
+  "Time": "2026-12-06T22:18:44.8331423+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Huion New 1060 Plus'",
   "StackTrace": null,
@@ -856,7 +928,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.396829+03:00",
+  "Time": "2026-12-06T22:18:44.8331481+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Huion Note X10'",
   "StackTrace": null,
@@ -864,7 +936,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3968369+03:00",
+  "Time": "2026-12-06T22:18:44.8331519+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Huion Q11K V2'",
   "StackTrace": null,
@@ -872,7 +944,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3968453+03:00",
+  "Time": "2026-12-06T22:18:44.833156+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Huion Q11K'",
   "StackTrace": null,
@@ -880,7 +952,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3968572+03:00",
+  "Time": "2026-12-06T22:18:44.8331617+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Huion Q620M'",
   "StackTrace": null,
@@ -888,7 +960,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3968652+03:00",
+  "Time": "2026-12-06T22:18:44.8331656+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Huion Q630M'",
   "StackTrace": null,
@@ -896,7 +968,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3968745+03:00",
+  "Time": "2026-12-06T22:18:44.8331695+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Huion RDS-160'",
   "StackTrace": null,
@@ -904,7 +976,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.396883+03:00",
+  "Time": "2026-12-06T22:18:44.8331738+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Huion RDS-220'",
   "StackTrace": null,
@@ -912,7 +984,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.396891+03:00",
+  "Time": "2026-12-06T22:18:44.8331778+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Huion RTE-100'",
   "StackTrace": null,
@@ -920,7 +992,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3968994+03:00",
+  "Time": "2026-12-06T22:18:44.8331815+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Huion RTM-500'",
   "StackTrace": null,
@@ -928,7 +1000,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3969107+03:00",
+  "Time": "2026-12-06T22:18:44.8331874+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Huion RTP-700'",
   "StackTrace": null,
@@ -936,7 +1008,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3969215+03:00",
+  "Time": "2026-12-06T22:18:44.8331926+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Huion WH1409 V2 (Variant 2)'",
   "StackTrace": null,
@@ -944,7 +1016,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3969299+03:00",
+  "Time": "2026-12-06T22:18:44.833197+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Huion WH1409 V2'",
   "StackTrace": null,
@@ -952,7 +1024,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3969376+03:00",
+  "Time": "2026-12-06T22:18:44.8332007+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Huion WH1409'",
   "StackTrace": null,
@@ -960,7 +1032,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3969459+03:00",
+  "Time": "2026-12-06T22:18:44.8332043+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'KENTING K5540'",
   "StackTrace": null,
@@ -968,7 +1040,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3969554+03:00",
+  "Time": "2026-12-06T22:18:44.8332085+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'LetSketch WP9620C'",
   "StackTrace": null,
@@ -976,7 +1048,15 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3969634+03:00",
+  "Time": "2026-12-06T22:18:44.8332123+03:00",
+  "Group": "Detect",
+  "Message": "Searching for tablet 'LetSketch WP9622C'",
+  "StackTrace": null,
+  "Level": 0,
+  "Notification": false
+},
+{
+  "Time": "2026-12-06T22:18:44.8332159+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'LifeTec LT9570'",
   "StackTrace": null,
@@ -984,7 +1064,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.396971+03:00",
+  "Time": "2026-12-06T22:18:44.8332253+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Monoprice 10594'",
   "StackTrace": null,
@@ -992,7 +1072,15 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3969853+03:00",
+  "Time": "2026-12-06T22:18:44.833236+03:00",
+  "Group": "Detect",
+  "Message": "Searching for tablet 'Monoprice 21826'",
+  "StackTrace": null,
+  "Level": 0,
+  "Notification": false
+},
+{
+  "Time": "2026-12-06T22:18:44.8332403+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Monoprice MP1060-HA60'",
   "StackTrace": null,
@@ -1000,7 +1088,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3969939+03:00",
+  "Time": "2026-12-06T22:18:44.8332449+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Parblo A609'",
   "StackTrace": null,
@@ -1008,7 +1096,15 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3970021+03:00",
+  "Time": "2026-12-06T22:18:44.8332487+03:00",
+  "Group": "Detect",
+  "Message": "Searching for tablet 'Parblo A610 Plus'",
+  "StackTrace": null,
+  "Level": 0,
+  "Notification": false
+},
+{
+  "Time": "2026-12-06T22:18:44.8332524+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Parblo A610 Pro (Variant 2)'",
   "StackTrace": null,
@@ -1016,7 +1112,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3970099+03:00",
+  "Time": "2026-12-06T22:18:44.8332566+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Parblo A610 Pro'",
   "StackTrace": null,
@@ -1024,7 +1120,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3970176+03:00",
+  "Time": "2026-12-06T22:18:44.8332601+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Parblo A610'",
   "StackTrace": null,
@@ -1032,7 +1128,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.397026+03:00",
+  "Time": "2026-12-06T22:18:44.8332639+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Parblo A640 V2'",
   "StackTrace": null,
@@ -1040,7 +1136,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3970344+03:00",
+  "Time": "2026-12-06T22:18:44.8332681+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Parblo A640'",
   "StackTrace": null,
@@ -1048,7 +1144,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3970429+03:00",
+  "Time": "2026-12-06T22:18:44.8332716+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Parblo Intangbo M'",
   "StackTrace": null,
@@ -1056,7 +1152,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3970535+03:00",
+  "Time": "2026-12-06T22:18:44.833277+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Parblo Intangbo S'",
   "StackTrace": null,
@@ -1064,7 +1160,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3970635+03:00",
+  "Time": "2026-12-06T22:18:44.8332827+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Parblo Intangbo SW'",
   "StackTrace": null,
@@ -1072,7 +1168,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3970709+03:00",
+  "Time": "2026-12-06T22:18:44.8332863+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Parblo Ninos M'",
   "StackTrace": null,
@@ -1080,7 +1176,15 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3970826+03:00",
+  "Time": "2026-12-06T22:18:44.8332921+03:00",
+  "Group": "Detect",
+  "Message": "Searching for tablet 'Parblo Ninos N10B'",
+  "StackTrace": null,
+  "Level": 0,
+  "Notification": false
+},
+{
+  "Time": "2026-12-06T22:18:44.833296+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Parblo Ninos N4'",
   "StackTrace": null,
@@ -1088,7 +1192,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3970917+03:00",
+  "Time": "2026-12-06T22:18:44.8333012+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Parblo Ninos N7'",
   "StackTrace": null,
@@ -1096,7 +1200,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3971033+03:00",
+  "Time": "2026-12-06T22:18:44.8333066+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Parblo Ninos N7B'",
   "StackTrace": null,
@@ -1104,7 +1208,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3971114+03:00",
+  "Time": "2026-12-06T22:18:44.8333107+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Parblo Ninos S'",
   "StackTrace": null,
@@ -1112,7 +1216,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3971237+03:00",
+  "Time": "2026-12-06T22:18:44.8333162+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'RobotPen T9A'",
   "StackTrace": null,
@@ -1120,7 +1224,15 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3971331+03:00",
+  "Time": "2026-12-06T22:18:44.83332+03:00",
+  "Group": "Detect",
+  "Message": "Searching for tablet 'Silvercrest SGT 10.6 A2'",
+  "StackTrace": null,
+  "Level": 0,
+  "Notification": false
+},
+{
+  "Time": "2026-12-06T22:18:44.8333238+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Trust Flex Design Tablet'",
   "StackTrace": null,
@@ -1128,7 +1240,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3971453+03:00",
+  "Time": "2026-12-06T22:18:44.8333279+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Turcom TS-6580'",
   "StackTrace": null,
@@ -1136,7 +1248,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3971579+03:00",
+  "Time": "2026-12-06T22:18:44.8333329+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'UC-Logic 1060N'",
   "StackTrace": null,
@@ -1144,7 +1256,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3971697+03:00",
+  "Time": "2026-12-06T22:18:44.8333386+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'UC-Logic PF1209'",
   "StackTrace": null,
@@ -1152,7 +1264,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3971785+03:00",
+  "Time": "2026-12-06T22:18:44.8333423+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'UC-Logic TWMNA62'",
   "StackTrace": null,
@@ -1160,7 +1272,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3971865+03:00",
+  "Time": "2026-12-06T22:18:44.8333461+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'UGEE M708 V2'",
   "StackTrace": null,
@@ -1168,7 +1280,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3971978+03:00",
+  "Time": "2026-12-06T22:18:44.8333516+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'UGEE M708 V3'",
   "StackTrace": null,
@@ -1176,7 +1288,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3972446+03:00",
+  "Time": "2026-12-06T22:18:44.8333551+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'UGEE M708'",
   "StackTrace": null,
@@ -1184,7 +1296,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.397256+03:00",
+  "Time": "2026-12-06T22:18:44.8333592+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'UGEE M808'",
   "StackTrace": null,
@@ -1192,7 +1304,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3972644+03:00",
+  "Time": "2026-12-06T22:18:44.8333634+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'UGEE M908'",
   "StackTrace": null,
@@ -1200,7 +1312,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3972733+03:00",
+  "Time": "2026-12-06T22:18:44.833367+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'UGEE S1060'",
   "StackTrace": null,
@@ -1208,7 +1320,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3972819+03:00",
+  "Time": "2026-12-06T22:18:44.8333708+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'UGEE S640'",
   "StackTrace": null,
@@ -1216,7 +1328,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3972904+03:00",
+  "Time": "2026-12-06T22:18:44.8333748+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'UGEE U1200'",
   "StackTrace": null,
@@ -1224,7 +1336,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3972983+03:00",
+  "Time": "2026-12-06T22:18:44.8333786+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'UGEE U1600'",
   "StackTrace": null,
@@ -1232,7 +1344,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3973075+03:00",
+  "Time": "2026-12-06T22:18:44.8333822+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'UGEE UE16'",
   "StackTrace": null,
@@ -1240,7 +1352,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3973161+03:00",
+  "Time": "2026-12-06T22:18:44.833386+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'VEIKK A15 Pro'",
   "StackTrace": null,
@@ -1248,7 +1360,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3973272+03:00",
+  "Time": "2026-12-06T22:18:44.8333915+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'VEIKK A15 V2'",
   "StackTrace": null,
@@ -1256,7 +1368,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3973362+03:00",
+  "Time": "2026-12-06T22:18:44.8333952+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'VEIKK A15'",
   "StackTrace": null,
@@ -1264,7 +1376,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3973444+03:00",
+  "Time": "2026-12-06T22:18:44.8333993+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'VEIKK A30 V2'",
   "StackTrace": null,
@@ -1272,7 +1384,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3973525+03:00",
+  "Time": "2026-12-06T22:18:44.8334029+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'VEIKK A30'",
   "StackTrace": null,
@@ -1280,7 +1392,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3973622+03:00",
+  "Time": "2026-12-06T22:18:44.8334066+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'VEIKK A50 (Variant 2)'",
   "StackTrace": null,
@@ -1288,7 +1400,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3973703+03:00",
+  "Time": "2026-12-06T22:18:44.8334103+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'VEIKK A50'",
   "StackTrace": null,
@@ -1296,7 +1408,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3973816+03:00",
+  "Time": "2026-12-06T22:18:44.8334156+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'VEIKK S640 V2'",
   "StackTrace": null,
@@ -1304,7 +1416,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3973895+03:00",
+  "Time": "2026-12-06T22:18:44.8334193+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'VEIKK S640'",
   "StackTrace": null,
@@ -1312,7 +1424,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.397398+03:00",
+  "Time": "2026-12-06T22:18:44.8334236+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'VEIKK VK1060'",
   "StackTrace": null,
@@ -1320,7 +1432,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3974066+03:00",
+  "Time": "2026-12-06T22:18:44.8334276+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'VEIKK VK1060PRO'",
   "StackTrace": null,
@@ -1328,7 +1440,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3974158+03:00",
+  "Time": "2026-12-06T22:18:44.8334313+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'VEIKK VK1200'",
   "StackTrace": null,
@@ -1336,7 +1448,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3974241+03:00",
+  "Time": "2026-12-06T22:18:44.8334352+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'VEIKK VK2200PRO'",
   "StackTrace": null,
@@ -1344,7 +1456,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3974326+03:00",
+  "Time": "2026-12-06T22:18:44.8334393+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'VEIKK VK430 V2'",
   "StackTrace": null,
@@ -1352,7 +1464,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3974416+03:00",
+  "Time": "2026-12-06T22:18:44.8334432+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'VEIKK VK430'",
   "StackTrace": null,
@@ -1360,7 +1472,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.397452+03:00",
+  "Time": "2026-12-06T22:18:44.8334489+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'VEIKK VK640'",
   "StackTrace": null,
@@ -1368,7 +1480,15 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3974606+03:00",
+  "Time": "2026-12-06T22:18:44.8334527+03:00",
+  "Group": "Detect",
+  "Message": "Searching for tablet 'VEIKK VK850'",
+  "StackTrace": null,
+  "Level": 0,
+  "Notification": false
+},
+{
+  "Time": "2026-12-06T22:18:44.8334565+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'VEIKK Voila (VO1060)'",
   "StackTrace": null,
@@ -1376,7 +1496,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3974803+03:00",
+  "Time": "2026-12-06T22:18:44.8334603+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'ViewSonic Woodpad PF0730'",
   "StackTrace": null,
@@ -1384,7 +1504,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3974938+03:00",
+  "Time": "2026-12-06T22:18:44.833466+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'ViewSonic Woodpad PF1030'",
   "StackTrace": null,
@@ -1392,7 +1512,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.397503+03:00",
+  "Time": "2026-12-06T22:18:44.8334695+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Wacom CTC-4110WL'",
   "StackTrace": null,
@@ -1400,7 +1520,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3975134+03:00",
+  "Time": "2026-12-06T22:18:44.8334737+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Wacom CTC-6110WL'",
   "StackTrace": null,
@@ -1408,7 +1528,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3975268+03:00",
+  "Time": "2026-12-06T22:18:44.8334787+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Wacom CTE-430'",
   "StackTrace": null,
@@ -1416,7 +1536,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.397758+03:00",
+  "Time": "2026-12-06T22:18:44.8336431+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Wacom CTE-440'",
   "StackTrace": null,
@@ -1424,7 +1544,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3977805+03:00",
+  "Time": "2026-12-06T22:18:44.8336557+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Wacom CTE-450'",
   "StackTrace": null,
@@ -1432,7 +1552,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3977896+03:00",
+  "Time": "2026-12-06T22:18:44.8336602+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Wacom CTE-460'",
   "StackTrace": null,
@@ -1440,7 +1560,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3978014+03:00",
+  "Time": "2026-12-06T22:18:44.8336653+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Wacom CTE-630'",
   "StackTrace": null,
@@ -1448,7 +1568,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3978121+03:00",
+  "Time": "2026-12-06T22:18:44.8336709+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Wacom CTE-640'",
   "StackTrace": null,
@@ -1456,7 +1576,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3978242+03:00",
+  "Time": "2026-12-06T22:18:44.8336758+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Wacom CTE-650'",
   "StackTrace": null,
@@ -1464,7 +1584,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3978325+03:00",
+  "Time": "2026-12-06T22:18:44.8336792+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Wacom CTE-660'",
   "StackTrace": null,
@@ -1472,7 +1592,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3978402+03:00",
+  "Time": "2026-12-06T22:18:44.8336834+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Wacom CTF-430'",
   "StackTrace": null,
@@ -1480,7 +1600,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3978493+03:00",
+  "Time": "2026-12-06T22:18:44.8336869+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Wacom CTH-300'",
   "StackTrace": null,
@@ -1488,7 +1608,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3978568+03:00",
+  "Time": "2026-12-06T22:18:44.8336904+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Wacom CTH-301'",
   "StackTrace": null,
@@ -1496,7 +1616,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3978644+03:00",
+  "Time": "2026-12-06T22:18:44.8336942+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Wacom CTH-460'",
   "StackTrace": null,
@@ -1504,7 +1624,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.397878+03:00",
+  "Time": "2026-12-06T22:18:44.8337028+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Wacom CTH-461'",
   "StackTrace": null,
@@ -1512,7 +1632,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3978956+03:00",
+  "Time": "2026-12-06T22:18:44.8337113+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Wacom CTH-470'",
   "StackTrace": null,
@@ -1520,7 +1640,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3979069+03:00",
+  "Time": "2026-12-06T22:18:44.8337164+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Wacom CTH-480'",
   "StackTrace": null,
@@ -1528,7 +1648,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.397918+03:00",
+  "Time": "2026-12-06T22:18:44.8337219+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Wacom CTH-490'",
   "StackTrace": null,
@@ -1536,7 +1656,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3979281+03:00",
+  "Time": "2026-12-06T22:18:44.8337272+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Wacom CTH-661'",
   "StackTrace": null,
@@ -1544,7 +1664,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3979461+03:00",
+  "Time": "2026-12-06T22:18:44.8337357+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Wacom CTH-670'",
   "StackTrace": null,
@@ -1552,7 +1672,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3979584+03:00",
+  "Time": "2026-12-06T22:18:44.8337418+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Wacom CTH-680'",
   "StackTrace": null,
@@ -1560,7 +1680,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3979693+03:00",
+  "Time": "2026-12-06T22:18:44.833747+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Wacom CTH-690'",
   "StackTrace": null,
@@ -1568,7 +1688,15 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3979829+03:00",
+  "Time": "2026-12-06T22:18:44.833753+03:00",
+  "Group": "Detect",
+  "Message": "Searching for tablet 'Wacom CTK-4120'",
+  "StackTrace": null,
+  "Level": 0,
+  "Notification": false
+},
+{
+  "Time": "2026-12-06T22:18:44.8337566+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Wacom CTL-4100'",
   "StackTrace": null,
@@ -1576,7 +1704,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3979945+03:00",
+  "Time": "2026-12-06T22:18:44.8337618+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Wacom CTL-4100WL'",
   "StackTrace": null,
@@ -1584,7 +1712,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3980207+03:00",
+  "Time": "2026-12-06T22:18:44.833775+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Wacom CTL-460'",
   "StackTrace": null,
@@ -1592,7 +1720,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3980315+03:00",
+  "Time": "2026-12-06T22:18:44.8337803+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Wacom CTL-470'",
   "StackTrace": null,
@@ -1600,7 +1728,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3980448+03:00",
+  "Time": "2026-12-06T22:18:44.8337861+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Wacom CTL-471'",
   "StackTrace": null,
@@ -1608,7 +1736,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.3980569+03:00",
+  "Time": "2026-12-06T22:18:44.8337912+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Wacom CTL-472'",
   "StackTrace": null,
@@ -1616,15 +1744,15 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4842777+03:00",
+  "Time": "2026-12-06T22:18:44.9097743+03:00",
   "Group": "Device",
-  "Message": "Initializing device 'CTL-472' /sys/devices/pci0000:00/0000:00:08.3/0000:07:00.4/usb8/8-1/8-1.4/8-1.4:1.0/0003:056A:037A.0044/hidraw/hidraw8",
+  "Message": "Initializing device 'CTL-472' /sys/devices/pci0000:00/0000:00:08.3/0000:07:00.4/usb8/8-1/8-1.4/8-1.4:1.0/0003:056A:037A.0009/hidraw/hidraw8",
   "StackTrace": null,
   "Level": 0,
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4843588+03:00",
+  "Time": "2026-12-06T22:18:44.909849+03:00",
   "Group": "Device",
   "Message": "Using report parser type 'OpenTabletDriver.Configurations.Parsers.Wacom.Intuos.IntuosReportParser'",
   "StackTrace": null,
@@ -1632,7 +1760,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4869538+03:00",
+  "Time": "2026-12-06T22:18:44.912456+03:00",
   "Group": "Device",
   "Message": "Set device feature: 02-02",
   "StackTrace": null,
@@ -1640,7 +1768,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4872576+03:00",
+  "Time": "2026-12-06T22:18:44.9127749+03:00",
   "Group": "Detect",
   "Message": "Found tablet 'Wacom CTL-472'",
   "StackTrace": null,
@@ -1648,7 +1776,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4887301+03:00",
+  "Time": "2026-12-06T22:18:44.9140382+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Wacom CTL-480'",
   "StackTrace": null,
@@ -1656,7 +1784,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4887701+03:00",
+  "Time": "2026-12-06T22:18:44.9140683+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Wacom CTL-490'",
   "StackTrace": null,
@@ -1664,7 +1792,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4887839+03:00",
+  "Time": "2026-12-06T22:18:44.914076+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Wacom CTL-6100'",
   "StackTrace": null,
@@ -1672,7 +1800,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4887919+03:00",
+  "Time": "2026-12-06T22:18:44.9140799+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Wacom CTL-6100WL'",
   "StackTrace": null,
@@ -1680,7 +1808,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4888002+03:00",
+  "Time": "2026-12-06T22:18:44.9140858+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Wacom CTL-671'",
   "StackTrace": null,
@@ -1688,7 +1816,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4888079+03:00",
+  "Time": "2026-12-06T22:18:44.914091+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Wacom CTL-672'",
   "StackTrace": null,
@@ -1696,7 +1824,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4888157+03:00",
+  "Time": "2026-12-06T22:18:44.914097+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Wacom CTL-680'",
   "StackTrace": null,
@@ -1704,7 +1832,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4888246+03:00",
+  "Time": "2026-12-06T22:18:44.9141022+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Wacom CTL-690'",
   "StackTrace": null,
@@ -1712,7 +1840,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4888325+03:00",
+  "Time": "2026-12-06T22:18:44.9141083+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Wacom DTC-121'",
   "StackTrace": null,
@@ -1720,7 +1848,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4888397+03:00",
+  "Time": "2026-12-06T22:18:44.9141122+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Wacom DTC-133'",
   "StackTrace": null,
@@ -1728,7 +1856,15 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4888478+03:00",
+  "Time": "2026-12-06T22:18:44.9141171+03:00",
+  "Group": "Detect",
+  "Message": "Searching for tablet 'Wacom Cintiq 13HD Touch (DTH-1300)'",
+  "StackTrace": null,
+  "Level": 0,
+  "Notification": false
+},
+{
+  "Time": "2026-12-06T22:18:44.9141213+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Wacom DTH-1320'",
   "StackTrace": null,
@@ -1736,7 +1872,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4888547+03:00",
+  "Time": "2026-12-06T22:18:44.9141249+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Wacom Movink 13 (DTH-135)'",
   "StackTrace": null,
@@ -1744,7 +1880,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4888606+03:00",
+  "Time": "2026-12-06T22:18:44.9141286+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Wacom Cintiq 22HD Touch (DTH-2200)'",
   "StackTrace": null,
@@ -1752,7 +1888,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4888669+03:00",
+  "Time": "2026-12-06T22:18:44.9141332+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Wacom Cintiq Pro 22 (DTH-227)'",
   "StackTrace": null,
@@ -1760,7 +1896,15 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4888726+03:00",
+  "Time": "2026-12-06T22:18:44.9141371+03:00",
+  "Group": "Detect",
+  "Message": "Searching for tablet 'Wacom Cintiq 27QHD (DTH-2700)'",
+  "StackTrace": null,
+  "Level": 0,
+  "Notification": false
+},
+{
+  "Time": "2026-12-06T22:18:44.9141407+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Wacom Cintiq Pro 27 (DTH-271)'",
   "StackTrace": null,
@@ -1768,7 +1912,15 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4888792+03:00",
+  "Time": "2026-12-06T22:18:44.914145+03:00",
+  "Group": "Detect",
+  "Message": "Searching for tablet 'Wacom Cintiq Pro 32 (DTH-3220)'",
+  "StackTrace": null,
+  "Level": 0,
+  "Notification": false
+},
+{
+  "Time": "2026-12-06T22:18:44.9141486+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Wacom Cintiq 13HD (DTK-1300)'",
   "StackTrace": null,
@@ -1776,7 +1928,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.488885+03:00",
+  "Time": "2026-12-06T22:18:44.9141522+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Wacom Cintiq 16 (DTK-1660)'",
   "StackTrace": null,
@@ -1784,7 +1936,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4888921+03:00",
+  "Time": "2026-12-06T22:18:44.9141574+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Wacom Cintiq 21UX (DTK-2100)'",
   "StackTrace": null,
@@ -1792,7 +1944,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4888984+03:00",
+  "Time": "2026-12-06T22:18:44.914161+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Wacom Cintiq 22HD (DTK-2200)'",
   "StackTrace": null,
@@ -1800,7 +1952,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4889061+03:00",
+  "Time": "2026-12-06T22:18:44.9141669+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Wacom Cintiq 12WX (DTZ-1200W)'",
   "StackTrace": null,
@@ -1808,7 +1960,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4889116+03:00",
+  "Time": "2026-12-06T22:18:44.9141706+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Wacom Cintiq 21UX (DTZ-2100)'",
   "StackTrace": null,
@@ -1816,7 +1968,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4889204+03:00",
+  "Time": "2026-12-06T22:18:44.914174+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Wacom ET-0405-U'",
   "StackTrace": null,
@@ -1824,7 +1976,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4889278+03:00",
+  "Time": "2026-12-06T22:18:44.9141793+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Wacom ET-0405A-U'",
   "StackTrace": null,
@@ -1832,7 +1984,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4889356+03:00",
+  "Time": "2026-12-06T22:18:44.9141846+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Wacom FT-0405-U'",
   "StackTrace": null,
@@ -1840,7 +1992,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4889458+03:00",
+  "Time": "2026-12-06T22:18:44.9141903+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Wacom GD-0405-U'",
   "StackTrace": null,
@@ -1848,7 +2000,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4889563+03:00",
+  "Time": "2026-12-06T22:18:44.9141954+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Wacom GD-0608-U'",
   "StackTrace": null,
@@ -1856,7 +2008,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4889783+03:00",
+  "Time": "2026-12-06T22:18:44.9142014+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Wacom GD-0912-U'",
   "StackTrace": null,
@@ -1864,7 +2016,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4889864+03:00",
+  "Time": "2026-12-06T22:18:44.9142089+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Wacom GD-1212-U'",
   "StackTrace": null,
@@ -1872,7 +2024,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4889934+03:00",
+  "Time": "2026-12-06T22:18:44.9142177+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Wacom GD-1218-U'",
   "StackTrace": null,
@@ -1880,7 +2032,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4890011+03:00",
+  "Time": "2026-12-06T22:18:44.9142391+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Wacom MTE-450'",
   "StackTrace": null,
@@ -1888,7 +2040,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4890085+03:00",
+  "Time": "2026-12-06T22:18:44.9142458+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Wacom Cintiq 18SX (PL-800-U)'",
   "StackTrace": null,
@@ -1896,7 +2048,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4890144+03:00",
+  "Time": "2026-12-06T22:18:44.9142496+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Wacom PTH-450'",
   "StackTrace": null,
@@ -1904,7 +2056,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4890225+03:00",
+  "Time": "2026-12-06T22:18:44.9142556+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Wacom PTH-451'",
   "StackTrace": null,
@@ -1912,7 +2064,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4890302+03:00",
+  "Time": "2026-12-06T22:18:44.9142612+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Wacom PTH-460'",
   "StackTrace": null,
@@ -1920,7 +2072,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4890392+03:00",
+  "Time": "2026-12-06T22:18:44.9142683+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Wacom PTH-650'",
   "StackTrace": null,
@@ -1928,7 +2080,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.489047+03:00",
+  "Time": "2026-12-06T22:18:44.9142737+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Wacom PTH-651'",
   "StackTrace": null,
@@ -1936,7 +2088,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4890543+03:00",
+  "Time": "2026-12-06T22:18:44.9142797+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Wacom PTH-660'",
   "StackTrace": null,
@@ -1944,7 +2096,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.489062+03:00",
+  "Time": "2026-12-06T22:18:44.9142849+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Wacom PTH-850'",
   "StackTrace": null,
@@ -1952,7 +2104,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4890693+03:00",
+  "Time": "2026-12-06T22:18:44.9142907+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Wacom PTH-851'",
   "StackTrace": null,
@@ -1960,7 +2112,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4890768+03:00",
+  "Time": "2026-12-06T22:18:44.9142958+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Wacom PTH-860'",
   "StackTrace": null,
@@ -1968,7 +2120,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4890839+03:00",
+  "Time": "2026-12-06T22:18:44.9143016+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Wacom PTK-1240'",
   "StackTrace": null,
@@ -1976,7 +2128,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4890915+03:00",
+  "Time": "2026-12-06T22:18:44.9143071+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Wacom PTK-440'",
   "StackTrace": null,
@@ -1984,7 +2136,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4890986+03:00",
+  "Time": "2026-12-06T22:18:44.9143128+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Wacom PTK-450'",
   "StackTrace": null,
@@ -1992,7 +2144,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.489106+03:00",
+  "Time": "2026-12-06T22:18:44.9143181+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Wacom PTK-470'",
   "StackTrace": null,
@@ -2000,7 +2152,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4891114+03:00",
+  "Time": "2026-12-06T22:18:44.9143225+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Wacom PTK-540WL'",
   "StackTrace": null,
@@ -2008,7 +2160,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.489119+03:00",
+  "Time": "2026-12-06T22:18:44.9143275+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Wacom PTK-640'",
   "StackTrace": null,
@@ -2016,7 +2168,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.489126+03:00",
+  "Time": "2026-12-06T22:18:44.9143331+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Wacom PTK-650'",
   "StackTrace": null,
@@ -2024,7 +2176,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4891356+03:00",
+  "Time": "2026-12-06T22:18:44.9143382+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Wacom PTK-670'",
   "StackTrace": null,
@@ -2032,7 +2184,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.489146+03:00",
+  "Time": "2026-12-06T22:18:44.9143422+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Wacom PTK-840'",
   "StackTrace": null,
@@ -2040,7 +2192,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4891545+03:00",
+  "Time": "2026-12-06T22:18:44.914347+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Wacom PTK-870'",
   "StackTrace": null,
@@ -2048,7 +2200,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4891599+03:00",
+  "Time": "2026-12-06T22:18:44.9143507+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Wacom PTU-600U'",
   "StackTrace": null,
@@ -2056,7 +2208,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4891655+03:00",
+  "Time": "2026-12-06T22:18:44.9143552+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Wacom PTZ-1230'",
   "StackTrace": null,
@@ -2064,7 +2216,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4891729+03:00",
+  "Time": "2026-12-06T22:18:44.9143602+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Wacom PTZ-1231W'",
   "StackTrace": null,
@@ -2072,7 +2224,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.48918+03:00",
+  "Time": "2026-12-06T22:18:44.9143657+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Wacom PTZ-430'",
   "StackTrace": null,
@@ -2080,7 +2232,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4891877+03:00",
+  "Time": "2026-12-06T22:18:44.9143709+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Wacom PTZ-431W'",
   "StackTrace": null,
@@ -2088,7 +2240,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4891951+03:00",
+  "Time": "2026-12-06T22:18:44.9143768+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Wacom PTZ-630'",
   "StackTrace": null,
@@ -2096,7 +2248,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4892025+03:00",
+  "Time": "2026-12-06T22:18:44.914382+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Wacom PTZ-631W'",
   "StackTrace": null,
@@ -2104,7 +2256,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4892098+03:00",
+  "Time": "2026-12-06T22:18:44.914388+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Wacom PTZ-930'",
   "StackTrace": null,
@@ -2112,7 +2264,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4892175+03:00",
+  "Time": "2026-12-06T22:18:44.9143932+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Wacom XD-0405-U'",
   "StackTrace": null,
@@ -2120,7 +2272,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4892244+03:00",
+  "Time": "2026-12-06T22:18:44.9143988+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Wacom XD-0608-U'",
   "StackTrace": null,
@@ -2128,7 +2280,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4892318+03:00",
+  "Time": "2026-12-06T22:18:44.9144043+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Wacom XD-0912-U'",
   "StackTrace": null,
@@ -2136,7 +2288,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.489239+03:00",
+  "Time": "2026-12-06T22:18:44.9144104+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Wacom XD-1212-U'",
   "StackTrace": null,
@@ -2144,7 +2296,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4892468+03:00",
+  "Time": "2026-12-06T22:18:44.9144156+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Wacom XD-1218-U'",
   "StackTrace": null,
@@ -2152,7 +2304,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4892539+03:00",
+  "Time": "2026-12-06T22:18:44.9144215+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'Waltop Slim Tablet 5.8\"'",
   "StackTrace": null,
@@ -2160,7 +2312,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4892599+03:00",
+  "Time": "2026-12-06T22:18:44.9144253+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'XenceLabs Pen Tablet Medium'",
   "StackTrace": null,
@@ -2168,7 +2320,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.489267+03:00",
+  "Time": "2026-12-06T22:18:44.914431+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'XenceLabs Pen Tablet Small'",
   "StackTrace": null,
@@ -2176,7 +2328,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4892721+03:00",
+  "Time": "2026-12-06T22:18:44.9144348+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'XENX P1-640'",
   "StackTrace": null,
@@ -2184,7 +2336,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4892781+03:00",
+  "Time": "2026-12-06T22:18:44.9144385+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'XENX P3-1060'",
   "StackTrace": null,
@@ -2192,7 +2344,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4892836+03:00",
+  "Time": "2026-12-06T22:18:44.9144423+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'XENX X1-640'",
   "StackTrace": null,
@@ -2200,7 +2352,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4892891+03:00",
+  "Time": "2026-12-06T22:18:44.9144463+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'XOPPOX D161'",
   "StackTrace": null,
@@ -2208,7 +2360,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4892951+03:00",
+  "Time": "2026-12-06T22:18:44.91445+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'XP-Pen Artist 10 (2nd Gen)'",
   "StackTrace": null,
@@ -2216,7 +2368,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4893006+03:00",
+  "Time": "2026-12-06T22:18:44.9144537+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'XP-Pen Artist 10S'",
   "StackTrace": null,
@@ -2224,7 +2376,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4893057+03:00",
+  "Time": "2026-12-06T22:18:44.9144576+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'XP-Pen Artist 12 (2nd Gen)'",
   "StackTrace": null,
@@ -2232,7 +2384,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4893118+03:00",
+  "Time": "2026-12-06T22:18:44.9144612+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'XP-Pen Artist 12 Pro'",
   "StackTrace": null,
@@ -2240,7 +2392,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4893171+03:00",
+  "Time": "2026-12-06T22:18:44.9144648+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'XP-Pen Artist 12'",
   "StackTrace": null,
@@ -2248,7 +2400,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4893223+03:00",
+  "Time": "2026-12-06T22:18:44.9144693+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'XP-Pen Artist 13 (2nd Gen)'",
   "StackTrace": null,
@@ -2256,7 +2408,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4893281+03:00",
+  "Time": "2026-12-06T22:18:44.914473+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'XP-Pen Artist 13.3 Pro V2'",
   "StackTrace": null,
@@ -2264,7 +2416,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4893337+03:00",
+  "Time": "2026-12-06T22:18:44.9144768+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'XP-Pen Artist 13.3 Pro'",
   "StackTrace": null,
@@ -2272,7 +2424,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4893392+03:00",
+  "Time": "2026-12-06T22:18:44.9144806+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'XP-Pen Artist 13.3'",
   "StackTrace": null,
@@ -2280,7 +2432,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4893448+03:00",
+  "Time": "2026-12-06T22:18:44.914485+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'XP-Pen Artist 15.6 Pro V2'",
   "StackTrace": null,
@@ -2288,7 +2440,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4893508+03:00",
+  "Time": "2026-12-06T22:18:44.9144889+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'XP-Pen Artist 15.6 Pro'",
   "StackTrace": null,
@@ -2296,7 +2448,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4893563+03:00",
+  "Time": "2026-12-06T22:18:44.9144927+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'XP-Pen Artist 15.6'",
   "StackTrace": null,
@@ -2304,7 +2456,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4893638+03:00",
+  "Time": "2026-12-06T22:18:44.9144983+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'XP-Pen Artist 16 (2nd Gen)'",
   "StackTrace": null,
@@ -2312,7 +2464,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4893693+03:00",
+  "Time": "2026-12-06T22:18:44.9145023+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'XP-Pen Artist 16 Pro'",
   "StackTrace": null,
@@ -2320,7 +2472,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4893748+03:00",
+  "Time": "2026-12-06T22:18:44.9145065+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'XP-Pen Artist 16'",
   "StackTrace": null,
@@ -2328,7 +2480,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4893804+03:00",
+  "Time": "2026-12-06T22:18:44.9145102+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'XP-Pen Artist 22 (2nd Gen)'",
   "StackTrace": null,
@@ -2336,7 +2488,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4893862+03:00",
+  "Time": "2026-12-06T22:18:44.9145138+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'XP-Pen Artist 22HD'",
   "StackTrace": null,
@@ -2344,7 +2496,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4893914+03:00",
+  "Time": "2026-12-06T22:18:44.9145173+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'XP-Pen Artist 22R Pro'",
   "StackTrace": null,
@@ -2352,7 +2504,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4893967+03:00",
+  "Time": "2026-12-06T22:18:44.9145217+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'XP-Pen Artist 24 Pro'",
   "StackTrace": null,
@@ -2360,7 +2512,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4894026+03:00",
+  "Time": "2026-12-06T22:18:44.9145254+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'XP-Pen Artist 24'",
   "StackTrace": null,
@@ -2368,7 +2520,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4894081+03:00",
+  "Time": "2026-12-06T22:18:44.914529+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'XP-Pen Artist Pro 14 (Gen2)'",
   "StackTrace": null,
@@ -2376,7 +2528,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4894135+03:00",
+  "Time": "2026-12-06T22:18:44.9145329+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'XP-Pen Artist Pro 16 (Gen2)'",
   "StackTrace": null,
@@ -2384,7 +2536,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4894197+03:00",
+  "Time": "2026-12-06T22:18:44.9145366+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'XP-Pen Artist Pro 16TP'",
   "StackTrace": null,
@@ -2392,7 +2544,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4894251+03:00",
+  "Time": "2026-12-06T22:18:44.9145402+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'XP-Pen Artist Pro 19 (Gen2)'",
   "StackTrace": null,
@@ -2400,7 +2552,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4894303+03:00",
+  "Time": "2026-12-06T22:18:44.9145442+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'XP-Pen Artist Pro 22 (Gen2)'",
   "StackTrace": null,
@@ -2408,7 +2560,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4894361+03:00",
+  "Time": "2026-12-06T22:18:44.9145478+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'XP-Pen Artist Pro 24 (Gen2)'",
   "StackTrace": null,
@@ -2416,7 +2568,23 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4894412+03:00",
+  "Time": "2026-12-06T22:18:44.9145516+03:00",
+  "Group": "Detect",
+  "Message": "Searching for tablet 'XP-Pen Artist Ultra 14'",
+  "StackTrace": null,
+  "Level": 0,
+  "Notification": false
+},
+{
+  "Time": "2026-12-06T22:18:44.9145555+03:00",
+  "Group": "Detect",
+  "Message": "Searching for tablet 'XP-Pen Artist Ultra 16'",
+  "StackTrace": null,
+  "Level": 0,
+  "Notification": false
+},
+{
+  "Time": "2026-12-06T22:18:44.9145599+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'XP-Pen Deco Fun L (CT1060)'",
   "StackTrace": null,
@@ -2424,7 +2592,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4894464+03:00",
+  "Time": "2026-12-06T22:18:44.9145635+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'XP-Pen Deco Fun XS (CT430)'",
   "StackTrace": null,
@@ -2432,7 +2600,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.489454+03:00",
+  "Time": "2026-12-06T22:18:44.9145693+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'XP-Pen Deco Fun S (CT640)'",
   "StackTrace": null,
@@ -2440,7 +2608,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4894611+03:00",
+  "Time": "2026-12-06T22:18:44.9145745+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'XP-Pen Deco 01 V2 (Variant 2)'",
   "StackTrace": null,
@@ -2448,7 +2616,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.489469+03:00",
+  "Time": "2026-12-06T22:18:44.9145816+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'XP-Pen Deco 01 V2'",
   "StackTrace": null,
@@ -2456,7 +2624,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4894777+03:00",
+  "Time": "2026-12-06T22:18:44.9145886+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'XP-Pen Deco 01 V3 (Variant 2)'",
   "StackTrace": null,
@@ -2464,7 +2632,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4894838+03:00",
+  "Time": "2026-12-06T22:18:44.9145926+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'XP-Pen Deco 01 V3'",
   "StackTrace": null,
@@ -2472,7 +2640,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4894891+03:00",
+  "Time": "2026-12-06T22:18:44.9145962+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'XP-Pen Deco 01'",
   "StackTrace": null,
@@ -2480,7 +2648,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4894944+03:00",
+  "Time": "2026-12-06T22:18:44.9145998+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'XP-Pen Deco 02'",
   "StackTrace": null,
@@ -2488,7 +2656,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4895002+03:00",
+  "Time": "2026-12-06T22:18:44.9146037+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'XP-Pen Deco 03'",
   "StackTrace": null,
@@ -2496,7 +2664,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4895056+03:00",
+  "Time": "2026-12-06T22:18:44.9146076+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'XP-Pen Deco 640 (IT640)'",
   "StackTrace": null,
@@ -2504,7 +2672,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4895112+03:00",
+  "Time": "2026-12-06T22:18:44.9146112+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'XP-Pen Deco L'",
   "StackTrace": null,
@@ -2512,7 +2680,15 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4895172+03:00",
+  "Time": "2026-12-06T22:18:44.9146153+03:00",
+  "Group": "Detect",
+  "Message": "Searching for tablet 'XP-Pen Deco LW (Variant 2)'",
+  "StackTrace": null,
+  "Level": 0,
+  "Notification": false
+},
+{
+  "Time": "2026-12-06T22:18:44.9146194+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'XP-Pen Deco LW'",
   "StackTrace": null,
@@ -2520,7 +2696,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4895226+03:00",
+  "Time": "2026-12-06T22:18:44.9146233+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'XP-Pen Deco M'",
   "StackTrace": null,
@@ -2528,7 +2704,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4895284+03:00",
+  "Time": "2026-12-06T22:18:44.9146281+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'XP-Pen Deco mini4'",
   "StackTrace": null,
@@ -2536,7 +2712,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.489536+03:00",
+  "Time": "2026-12-06T22:18:44.9146331+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'XP-Pen Deco mini7 V2'",
   "StackTrace": null,
@@ -2544,7 +2720,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4895444+03:00",
+  "Time": "2026-12-06T22:18:44.9146387+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'XP-Pen Deco mini7'",
   "StackTrace": null,
@@ -2552,7 +2728,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4895559+03:00",
+  "Time": "2026-12-06T22:18:44.9146465+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'XP-Pen Deco mini7W V2'",
   "StackTrace": null,
@@ -2560,7 +2736,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4895615+03:00",
+  "Time": "2026-12-06T22:18:44.9146508+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'XP-Pen Deco MW'",
   "StackTrace": null,
@@ -2568,7 +2744,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4895673+03:00",
+  "Time": "2026-12-06T22:18:44.9146547+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'XP-Pen Deco Pro LW Gen2'",
   "StackTrace": null,
@@ -2576,7 +2752,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4895726+03:00",
+  "Time": "2026-12-06T22:18:44.9146585+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'XP-Pen Deco Pro Medium'",
   "StackTrace": null,
@@ -2584,7 +2760,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4895779+03:00",
+  "Time": "2026-12-06T22:18:44.9146627+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'XP-Pen Deco Pro MW Gen2'",
   "StackTrace": null,
@@ -2592,7 +2768,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4895839+03:00",
+  "Time": "2026-12-06T22:18:44.9146665+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'XP-Pen Deco Pro MW'",
   "StackTrace": null,
@@ -2600,7 +2776,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.489591+03:00",
+  "Time": "2026-12-06T22:18:44.9146716+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'XP-Pen Deco Pro Small'",
   "StackTrace": null,
@@ -2608,7 +2784,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4895963+03:00",
+  "Time": "2026-12-06T22:18:44.9146758+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'XP-Pen Deco Pro SW'",
   "StackTrace": null,
@@ -2616,7 +2792,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4896019+03:00",
+  "Time": "2026-12-06T22:18:44.9146793+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'XP-Pen Deco Pro XLW Gen2'",
   "StackTrace": null,
@@ -2624,7 +2800,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4896075+03:00",
+  "Time": "2026-12-06T22:18:44.914683+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'XP-Pen Innovator 16'",
   "StackTrace": null,
@@ -2632,7 +2808,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4896129+03:00",
+  "Time": "2026-12-06T22:18:44.9146873+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'XP-Pen Star 02'",
   "StackTrace": null,
@@ -2640,7 +2816,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4896188+03:00",
+  "Time": "2026-12-06T22:18:44.9146908+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'XP-Pen Star 03 Pro'",
   "StackTrace": null,
@@ -2648,7 +2824,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4896241+03:00",
+  "Time": "2026-12-06T22:18:44.9146945+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'XP-Pen Star 03 V2'",
   "StackTrace": null,
@@ -2656,7 +2832,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4896297+03:00",
+  "Time": "2026-12-06T22:18:44.9146986+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'XP-Pen Star 03'",
   "StackTrace": null,
@@ -2664,7 +2840,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4896388+03:00",
+  "Time": "2026-12-06T22:18:44.9147049+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'XP-Pen Star 05 V3'",
   "StackTrace": null,
@@ -2672,7 +2848,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4896442+03:00",
+  "Time": "2026-12-06T22:18:44.9147093+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'XP-Pen Star 06'",
   "StackTrace": null,
@@ -2680,7 +2856,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4896514+03:00",
+  "Time": "2026-12-06T22:18:44.9147132+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'XP-Pen Star 06C'",
   "StackTrace": null,
@@ -2688,7 +2864,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.489657+03:00",
+  "Time": "2026-12-06T22:18:44.9147169+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'XP-Pen Star G430'",
   "StackTrace": null,
@@ -2696,7 +2872,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4896646+03:00",
+  "Time": "2026-12-06T22:18:44.9147228+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'XP-Pen Star G430S V2'",
   "StackTrace": null,
@@ -2704,7 +2880,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4896703+03:00",
+  "Time": "2026-12-06T22:18:44.9147267+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'XP-Pen Star G430S'",
   "StackTrace": null,
@@ -2712,7 +2888,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4896778+03:00",
+  "Time": "2026-12-06T22:18:44.9147323+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'XP-Pen Star G540 Pro'",
   "StackTrace": null,
@@ -2720,7 +2896,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4896834+03:00",
+  "Time": "2026-12-06T22:18:44.9147363+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'XP-Pen Star G540'",
   "StackTrace": null,
@@ -2728,7 +2904,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4896888+03:00",
+  "Time": "2026-12-06T22:18:44.9147401+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'XP-Pen Star G640 (Variant 2)'",
   "StackTrace": null,
@@ -2736,7 +2912,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4896941+03:00",
+  "Time": "2026-12-06T22:18:44.9147438+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'XP-Pen Star G640'",
   "StackTrace": null,
@@ -2744,7 +2920,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4897014+03:00",
+  "Time": "2026-12-06T22:18:44.9147494+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'XP-Pen Star G640S'",
   "StackTrace": null,
@@ -2752,7 +2928,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4897105+03:00",
+  "Time": "2026-12-06T22:18:44.9147565+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'XP-Pen Star G960'",
   "StackTrace": null,
@@ -2760,7 +2936,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.489716+03:00",
+  "Time": "2026-12-06T22:18:44.9147604+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'XP-Pen Star G960S Plus'",
   "StackTrace": null,
@@ -2768,7 +2944,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4897232+03:00",
+  "Time": "2026-12-06T22:18:44.9147661+03:00",
   "Group": "Detect",
   "Message": "Searching for tablet 'XP-Pen Star G960S'",
   "StackTrace": null,
@@ -2776,7 +2952,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.4917531+03:00",
+  "Time": "2026-12-06T22:18:44.9169128+03:00",
   "Group": "Settings",
   "Message": "Using OpenTabletDriver application data directory: /home/kaibi/.config/OpenTabletDriver",
   "StackTrace": null,
@@ -2784,7 +2960,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.5491938+03:00",
+  "Time": "2026-12-06T22:18:44.9793857+03:00",
   "Group": "Evdev",
   "Message": "Successfully initialized virtual pressure sensitive tablet. (code NONE)",
   "StackTrace": null,
@@ -2792,7 +2968,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.5521971+03:00",
+  "Time": "2026-12-06T22:18:44.9819346+03:00",
   "Group": "Wacom CTL-472",
   "Message": "Output mode: Artist Mode",
   "StackTrace": null,
@@ -2800,7 +2976,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.5557165+03:00",
+  "Time": "2026-12-06T22:18:44.9833757+03:00",
   "Group": "Wacom CTL-472",
   "Message": "Display area: [3520x1080@<1760  540>:0°],",
   "StackTrace": null,
@@ -2808,7 +2984,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.5558914+03:00",
+  "Time": "2026-12-06T22:18:44.9835283+03:00",
   "Group": "Wacom CTL-472",
   "Message": "Tablet area: [51x39,805@<118,70927  47,500004>:180°],",
   "StackTrace": null,
@@ -2816,7 +2992,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.5559813+03:00",
+  "Time": "2026-12-06T22:18:44.9836079+03:00",
   "Group": "Wacom CTL-472",
   "Message": "Clipping: Enabled",
   "StackTrace": null,
@@ -2824,7 +3000,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.5560579+03:00",
+  "Time": "2026-12-06T22:18:44.9836633+03:00",
   "Group": "Wacom CTL-472",
   "Message": "Ignoring reports outside area: Disabled",
   "StackTrace": null,
@@ -2832,7 +3008,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.5562022+03:00",
+  "Time": "2026-12-06T22:18:44.9838282+03:00",
   "Group": "Wacom CTL-472",
   "Message": "Pressure: Enabled",
   "StackTrace": null,
@@ -2840,7 +3016,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.5562863+03:00",
+  "Time": "2026-12-06T22:18:44.9839478+03:00",
   "Group": "Wacom CTL-472",
   "Message": "Tilt: Enabled",
   "StackTrace": null,
@@ -2848,7 +3024,15 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.5620359+03:00",
+  "Time": "2026-12-06T22:18:44.9840319+03:00",
+  "Group": "Wacom CTL-472",
+  "Message": "Rotation: Enabled",
+  "StackTrace": null,
+  "Level": 1,
+  "Notification": false
+},
+{
+  "Time": "2026-12-06T22:18:44.9899135+03:00",
   "Group": "Mouse Button Binding",
   "Message": "IMouseButtonHandler unavailable. Your selected output mode is incompatible",
   "StackTrace": null,
@@ -2856,7 +3040,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.562257+03:00",
+  "Time": "2026-12-06T22:18:44.9901223+03:00",
   "Group": "Wacom CTL-472",
   "Message": "Tip Binding: [Mouse Button Binding: Left]@1%",
   "StackTrace": null,
@@ -2864,183 +3048,15 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.5746185+03:00",
+  "Time": "2026-12-06T22:18:45.0029848+03:00",
   "Group": "Wacom CTL-472",
-  "Message": "Filter Settings Temporal Resampler: (frameShift: 0,6), (followRadius: 0,1), (latency: 0,2), (reverseSmoothing: 0,5), (extraFrames: True), (loggingEnabled: False), (Frequency: 1000)",
+  "Message": "Filter Settings Temporal Resampler: (frameShift: 0,6), (followRadius: 0,1), (latency: 0,2), (reverseSmoothing: 0,5), (extraFrames: False), (loggingEnabled: False), (Frequency: 700)",
   "StackTrace": null,
   "Level": 1,
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:15:49.5747222+03:00",
-  "Group": "Wacom CTL-472",
-  "Message": "Filter Settings Devocub Antichatter: (Latency: 0,2), (AntichatterStrength: 3), (AntichatterMultiplier: 1), (AntichatterOffsetX: 0), (AntichatterOffsetY: 1), (PredictionEnabled: False), (PredictionStrength: 1,1), (PredictionSharpness: 1), (PredictionOffsetX: 3), (PredictionOffsetY: 0,3), (Frequency: 1000)",
-  "StackTrace": null,
-  "Level": 1,
-  "Notification": false
-},
-{
-  "Time": "2026-09-22T01:15:49.5748243+03:00",
-  "Group": "Settings",
-  "Message": "Driver is enabled.",
-  "StackTrace": null,
-  "Level": 1,
-  "Notification": false
-},
-{
-  "Time": "2026-09-22T01:15:49.6221495+03:00",
-  "Group": "IPC",
-  "Message": "Connected to a client.",
-  "StackTrace": null,
-  "Level": 0,
-  "Notification": false
-},
-{
-  "Time": "2026-09-22T01:15:49.7851771+03:00",
-  "Group": "UnixXdgPath",
-  "Message": "XDG_DATA_HOME found: '/home/kaibi/.local/share'",
-  "StackTrace": null,
-  "Level": 0,
-  "Notification": false
-},
-{
-  "Time": "2026-09-22T01:15:49.7916923+03:00",
-  "Group": "UnixXdgPath",
-  "Message": "XDG_CONFIG_HOME found: '/home/kaibi/.config'",
-  "StackTrace": null,
-  "Level": 0,
-  "Notification": false
-},
-{
-  "Time": "2026-09-22T01:15:49.7921029+03:00",
-  "Group": "UnixXdgPath",
-  "Message": "XDG_RUNTIME_DIR found: '/run/user/1000'",
-  "StackTrace": null,
-  "Level": 0,
-  "Notification": false
-},
-{
-  "Time": "2026-09-22T01:15:49.7924966+03:00",
-  "Group": "UnixXdgPath",
-  "Message": "XDG_CACHE_HOME found: '/home/kaibi/.cache'",
-  "StackTrace": null,
-  "Level": 0,
-  "Notification": false
-},
-{
-  "Time": "2026-09-22T01:15:49.8217125+03:00",
-  "Group": "Plugin",
-  "Message": "Loading plugin 'Reconstructor'",
-  "StackTrace": null,
-  "Level": 0,
-  "Notification": false
-},
-{
-  "Time": "2026-09-22T01:15:49.830971+03:00",
-  "Group": "Plugin",
-  "Message": "Loading plugin 'DevocubFilters'",
-  "StackTrace": null,
-  "Level": 0,
-  "Notification": false
-},
-{
-  "Time": "2026-09-22T01:15:49.831786+03:00",
-  "Group": "Plugin",
-  "Message": "Loading plugin 'Temporal Resampler'",
-  "StackTrace": null,
-  "Level": 0,
-  "Notification": false
-},
-{
-  "Time": "2026-09-22T01:15:50.2102699+03:00",
-  "Group": "Settings",
-  "Message": "Presets have been refreshed. Loaded 0 presets.",
-  "StackTrace": null,
-  "Level": 1,
-  "Notification": false
-},
-{
-  "Time": "2026-09-22T01:16:30.6264984+03:00",
-  "Group": "Wacom CTL-472",
-  "Message": "Output mode: Artist Mode",
-  "StackTrace": null,
-  "Level": 1,
-  "Notification": false
-},
-{
-  "Time": "2026-09-22T01:16:30.6267756+03:00",
-  "Group": "Wacom CTL-472",
-  "Message": "Display area: [3520x1080@<1760  540>:0°],",
-  "StackTrace": null,
-  "Level": 1,
-  "Notification": false
-},
-{
-  "Time": "2026-09-22T01:16:30.6269199+03:00",
-  "Group": "Wacom CTL-472",
-  "Message": "Tablet area: [51x39,805@<118,70927  47,500004>:180°],",
-  "StackTrace": null,
-  "Level": 1,
-  "Notification": false
-},
-{
-  "Time": "2026-09-22T01:16:30.6270572+03:00",
-  "Group": "Wacom CTL-472",
-  "Message": "Clipping: Enabled",
-  "StackTrace": null,
-  "Level": 1,
-  "Notification": false
-},
-{
-  "Time": "2026-09-22T01:16:30.6271851+03:00",
-  "Group": "Wacom CTL-472",
-  "Message": "Ignoring reports outside area: Disabled",
-  "StackTrace": null,
-  "Level": 1,
-  "Notification": false
-},
-{
-  "Time": "2026-09-22T01:16:30.6273188+03:00",
-  "Group": "Wacom CTL-472",
-  "Message": "Pressure: Enabled",
-  "StackTrace": null,
-  "Level": 1,
-  "Notification": false
-},
-{
-  "Time": "2026-09-22T01:16:30.6274385+03:00",
-  "Group": "Wacom CTL-472",
-  "Message": "Tilt: Enabled",
-  "StackTrace": null,
-  "Level": 1,
-  "Notification": false
-},
-{
-  "Time": "2026-09-22T01:16:30.627755+03:00",
-  "Group": "Mouse Button Binding",
-  "Message": "IMouseButtonHandler unavailable. Your selected output mode is incompatible",
-  "StackTrace": null,
-  "Level": 3,
-  "Notification": false
-},
-{
-  "Time": "2026-09-22T01:16:30.6279026+03:00",
-  "Group": "Wacom CTL-472",
-  "Message": "Tip Binding: [Mouse Button Binding: Left]@1%",
-  "StackTrace": null,
-  "Level": 1,
-  "Notification": false
-},
-{
-  "Time": "2026-09-22T01:16:30.6294951+03:00",
-  "Group": "Wacom CTL-472",
-  "Message": "Filter Settings Temporal Resampler: (frameShift: 0,6), (followRadius: 0,1), (latency: 0,2), (reverseSmoothing: 0,5), (extraFrames: True), (loggingEnabled: False), (Frequency: 1000)",
-  "StackTrace": null,
-  "Level": 1,
-  "Notification": false
-},
-{
-  "Time": "2026-09-22T01:16:30.6296938+03:00",
+  "Time": "2026-12-06T22:18:45.0030725+03:00",
   "Group": "Wacom CTL-472",
   "Message": "Filter Settings Devocub Antichatter: (Latency: 0,2), (AntichatterStrength: 3), (AntichatterMultiplier: 1), (AntichatterOffsetX: 0), (AntichatterOffsetY: 1), (PredictionEnabled: False), (PredictionStrength: 1,1), (PredictionSharpness: 1), (PredictionOffsetX: 3), (PredictionOffsetY: 0,3), (Frequency: 700)",
   "StackTrace": null,
@@ -3048,7 +3064,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:16:30.6298631+03:00",
+  "Time": "2026-12-06T22:18:45.0031654+03:00",
   "Group": "Settings",
   "Message": "Driver is enabled.",
   "StackTrace": null,
@@ -3056,503 +3072,15 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T01:16:31.0769082+03:00",
-  "Group": "Wacom CTL-472",
-  "Message": "Output mode: Artist Mode",
-  "StackTrace": null,
-  "Level": 1,
-  "Notification": false
-},
-{
-  "Time": "2026-09-22T01:16:31.0771511+03:00",
-  "Group": "Wacom CTL-472",
-  "Message": "Display area: [3520x1080@<1760  540>:0°],",
-  "StackTrace": null,
-  "Level": 1,
-  "Notification": false
-},
-{
-  "Time": "2026-09-22T01:16:31.0772363+03:00",
-  "Group": "Wacom CTL-472",
-  "Message": "Tablet area: [51x39,805@<118,70927  47,500004>:180°],",
-  "StackTrace": null,
-  "Level": 1,
-  "Notification": false
-},
-{
-  "Time": "2026-09-22T01:16:31.0773109+03:00",
-  "Group": "Wacom CTL-472",
-  "Message": "Clipping: Enabled",
-  "StackTrace": null,
-  "Level": 1,
-  "Notification": false
-},
-{
-  "Time": "2026-09-22T01:16:31.0773453+03:00",
-  "Group": "Wacom CTL-472",
-  "Message": "Ignoring reports outside area: Disabled",
-  "StackTrace": null,
-  "Level": 1,
-  "Notification": false
-},
-{
-  "Time": "2026-09-22T01:16:31.0773764+03:00",
-  "Group": "Wacom CTL-472",
-  "Message": "Pressure: Enabled",
-  "StackTrace": null,
-  "Level": 1,
-  "Notification": false
-},
-{
-  "Time": "2026-09-22T01:16:31.0774054+03:00",
-  "Group": "Wacom CTL-472",
-  "Message": "Tilt: Enabled",
-  "StackTrace": null,
-  "Level": 1,
-  "Notification": false
-},
-{
-  "Time": "2026-09-22T01:16:31.0777291+03:00",
-  "Group": "Mouse Button Binding",
-  "Message": "IMouseButtonHandler unavailable. Your selected output mode is incompatible",
-  "StackTrace": null,
-  "Level": 3,
-  "Notification": false
-},
-{
-  "Time": "2026-09-22T01:16:31.0778005+03:00",
-  "Group": "Wacom CTL-472",
-  "Message": "Tip Binding: [Mouse Button Binding: Left]@1%",
-  "StackTrace": null,
-  "Level": 1,
-  "Notification": false
-},
-{
-  "Time": "2026-09-22T01:16:31.0811221+03:00",
-  "Group": "Wacom CTL-472",
-  "Message": "Filter Settings Temporal Resampler: (frameShift: 0,6), (followRadius: 0,1), (latency: 0,2), (reverseSmoothing: 0,5), (extraFrames: True), (loggingEnabled: False), (Frequency: 1000)",
-  "StackTrace": null,
-  "Level": 1,
-  "Notification": false
-},
-{
-  "Time": "2026-09-22T01:16:31.0813715+03:00",
-  "Group": "Wacom CTL-472",
-  "Message": "Filter Settings Devocub Antichatter: (Latency: 0,2), (AntichatterStrength: 3), (AntichatterMultiplier: 1), (AntichatterOffsetX: 0), (AntichatterOffsetY: 1), (PredictionEnabled: False), (PredictionStrength: 1,1), (PredictionSharpness: 1), (PredictionOffsetX: 3), (PredictionOffsetY: 0,3), (Frequency: 700)",
-  "StackTrace": null,
-  "Level": 1,
-  "Notification": false
-},
-{
-  "Time": "2026-09-22T01:16:31.0814785+03:00",
-  "Group": "Settings",
-  "Message": "Driver is enabled.",
-  "StackTrace": null,
-  "Level": 1,
-  "Notification": false
-},
-{
-  "Time": "2026-09-22T01:16:35.6746758+03:00",
-  "Group": "Wacom CTL-472",
-  "Message": "Output mode: Artist Mode",
-  "StackTrace": null,
-  "Level": 1,
-  "Notification": false
-},
-{
-  "Time": "2026-09-22T01:16:35.6748365+03:00",
-  "Group": "Wacom CTL-472",
-  "Message": "Display area: [3520x1080@<1760  540>:0°],",
-  "StackTrace": null,
-  "Level": 1,
-  "Notification": false
-},
-{
-  "Time": "2026-09-22T01:16:35.6749012+03:00",
-  "Group": "Wacom CTL-472",
-  "Message": "Tablet area: [51x39,805@<118,70927  47,500004>:180°],",
-  "StackTrace": null,
-  "Level": 1,
-  "Notification": false
-},
-{
-  "Time": "2026-09-22T01:16:35.6749441+03:00",
-  "Group": "Wacom CTL-472",
-  "Message": "Clipping: Enabled",
-  "StackTrace": null,
-  "Level": 1,
-  "Notification": false
-},
-{
-  "Time": "2026-09-22T01:16:35.6749803+03:00",
-  "Group": "Wacom CTL-472",
-  "Message": "Ignoring reports outside area: Disabled",
-  "StackTrace": null,
-  "Level": 1,
-  "Notification": false
-},
-{
-  "Time": "2026-09-22T01:16:35.6750689+03:00",
-  "Group": "Wacom CTL-472",
-  "Message": "Pressure: Enabled",
-  "StackTrace": null,
-  "Level": 1,
-  "Notification": false
-},
-{
-  "Time": "2026-09-22T01:16:35.6751372+03:00",
-  "Group": "Wacom CTL-472",
-  "Message": "Tilt: Enabled",
-  "StackTrace": null,
-  "Level": 1,
-  "Notification": false
-},
-{
-  "Time": "2026-09-22T01:16:35.6753829+03:00",
-  "Group": "Mouse Button Binding",
-  "Message": "IMouseButtonHandler unavailable. Your selected output mode is incompatible",
-  "StackTrace": null,
-  "Level": 3,
-  "Notification": false
-},
-{
-  "Time": "2026-09-22T01:16:35.6754577+03:00",
-  "Group": "Wacom CTL-472",
-  "Message": "Tip Binding: [Mouse Button Binding: Left]@1%",
-  "StackTrace": null,
-  "Level": 1,
-  "Notification": false
-},
-{
-  "Time": "2026-09-22T01:16:35.6788149+03:00",
-  "Group": "Wacom CTL-472",
-  "Message": "Filter Settings Temporal Resampler: (frameShift: 0,6), (followRadius: 0,1), (latency: 0,2), (reverseSmoothing: 0,5), (extraFrames: True), (loggingEnabled: False), (Frequency: 700)",
-  "StackTrace": null,
-  "Level": 1,
-  "Notification": false
-},
-{
-  "Time": "2026-09-22T01:16:35.6790508+03:00",
-  "Group": "Wacom CTL-472",
-  "Message": "Filter Settings Devocub Antichatter: (Latency: 0,2), (AntichatterStrength: 3), (AntichatterMultiplier: 1), (AntichatterOffsetX: 0), (AntichatterOffsetY: 1), (PredictionEnabled: False), (PredictionStrength: 1,1), (PredictionSharpness: 1), (PredictionOffsetX: 3), (PredictionOffsetY: 0,3), (Frequency: 700)",
-  "StackTrace": null,
-  "Level": 1,
-  "Notification": false
-},
-{
-  "Time": "2026-09-22T01:16:35.67912+03:00",
-  "Group": "Settings",
-  "Message": "Driver is enabled.",
-  "StackTrace": null,
-  "Level": 1,
-  "Notification": false
-},
-{
-  "Time": "2026-09-22T01:16:36.096482+03:00",
-  "Group": "Wacom CTL-472",
-  "Message": "Output mode: Artist Mode",
-  "StackTrace": null,
-  "Level": 1,
-  "Notification": false
-},
-{
-  "Time": "2026-09-22T01:16:36.0966359+03:00",
-  "Group": "Wacom CTL-472",
-  "Message": "Display area: [3520x1080@<1760  540>:0°],",
-  "StackTrace": null,
-  "Level": 1,
-  "Notification": false
-},
-{
-  "Time": "2026-09-22T01:16:36.0967315+03:00",
-  "Group": "Wacom CTL-472",
-  "Message": "Tablet area: [51x39,805@<118,70927  47,500004>:180°],",
-  "StackTrace": null,
-  "Level": 1,
-  "Notification": false
-},
-{
-  "Time": "2026-09-22T01:16:36.0967772+03:00",
-  "Group": "Wacom CTL-472",
-  "Message": "Clipping: Enabled",
-  "StackTrace": null,
-  "Level": 1,
-  "Notification": false
-},
-{
-  "Time": "2026-09-22T01:16:36.0968088+03:00",
-  "Group": "Wacom CTL-472",
-  "Message": "Ignoring reports outside area: Disabled",
-  "StackTrace": null,
-  "Level": 1,
-  "Notification": false
-},
-{
-  "Time": "2026-09-22T01:16:36.0968397+03:00",
-  "Group": "Wacom CTL-472",
-  "Message": "Pressure: Enabled",
-  "StackTrace": null,
-  "Level": 1,
-  "Notification": false
-},
-{
-  "Time": "2026-09-22T01:16:36.0968765+03:00",
-  "Group": "Wacom CTL-472",
-  "Message": "Tilt: Enabled",
-  "StackTrace": null,
-  "Level": 1,
-  "Notification": false
-},
-{
-  "Time": "2026-09-22T01:16:36.0970095+03:00",
-  "Group": "Mouse Button Binding",
-  "Message": "IMouseButtonHandler unavailable. Your selected output mode is incompatible",
-  "StackTrace": null,
-  "Level": 3,
-  "Notification": false
-},
-{
-  "Time": "2026-09-22T01:16:36.0970729+03:00",
-  "Group": "Wacom CTL-472",
-  "Message": "Tip Binding: [Mouse Button Binding: Left]@1%",
-  "StackTrace": null,
-  "Level": 1,
-  "Notification": false
-},
-{
-  "Time": "2026-09-22T01:16:36.0981538+03:00",
-  "Group": "Wacom CTL-472",
-  "Message": "Filter Settings Temporal Resampler: (frameShift: 0,6), (followRadius: 0,1), (latency: 0,2), (reverseSmoothing: 0,5), (extraFrames: True), (loggingEnabled: False), (Frequency: 700)",
-  "StackTrace": null,
-  "Level": 1,
-  "Notification": false
-},
-{
-  "Time": "2026-09-22T01:16:36.0982854+03:00",
-  "Group": "Wacom CTL-472",
-  "Message": "Filter Settings Devocub Antichatter: (Latency: 0,2), (AntichatterStrength: 3), (AntichatterMultiplier: 1), (AntichatterOffsetX: 0), (AntichatterOffsetY: 1), (PredictionEnabled: False), (PredictionStrength: 1,1), (PredictionSharpness: 1), (PredictionOffsetX: 3), (PredictionOffsetY: 0,3), (Frequency: 700)",
-  "StackTrace": null,
-  "Level": 1,
-  "Notification": false
-},
-{
-  "Time": "2026-09-22T01:16:36.0983233+03:00",
-  "Group": "Settings",
-  "Message": "Driver is enabled.",
-  "StackTrace": null,
-  "Level": 1,
-  "Notification": false
-},
-{
-  "Time": "2026-09-22T01:32:26.3886047+03:00",
-  "Group": "Wacom CTL-472",
-  "Message": "Output mode: Artist Mode",
-  "StackTrace": null,
-  "Level": 1,
-  "Notification": false
-},
-{
-  "Time": "2026-09-22T01:32:26.388726+03:00",
-  "Group": "Wacom CTL-472",
-  "Message": "Display area: [3520x1080@<1760  540>:0°],",
-  "StackTrace": null,
-  "Level": 1,
-  "Notification": false
-},
-{
-  "Time": "2026-09-22T01:32:26.3887592+03:00",
-  "Group": "Wacom CTL-472",
-  "Message": "Tablet area: [51x39,805@<118,70927  47,500004>:180°],",
-  "StackTrace": null,
-  "Level": 1,
-  "Notification": false
-},
-{
-  "Time": "2026-09-22T01:32:26.388816+03:00",
-  "Group": "Wacom CTL-472",
-  "Message": "Clipping: Enabled",
-  "StackTrace": null,
-  "Level": 1,
-  "Notification": false
-},
-{
-  "Time": "2026-09-22T01:32:26.3888371+03:00",
-  "Group": "Wacom CTL-472",
-  "Message": "Ignoring reports outside area: Disabled",
-  "StackTrace": null,
-  "Level": 1,
-  "Notification": false
-},
-{
-  "Time": "2026-09-22T01:32:26.3888529+03:00",
-  "Group": "Wacom CTL-472",
-  "Message": "Pressure: Enabled",
-  "StackTrace": null,
-  "Level": 1,
-  "Notification": false
-},
-{
-  "Time": "2026-09-22T01:32:26.388866+03:00",
-  "Group": "Wacom CTL-472",
-  "Message": "Tilt: Enabled",
-  "StackTrace": null,
-  "Level": 1,
-  "Notification": false
-},
-{
-  "Time": "2026-09-22T01:32:26.389008+03:00",
-  "Group": "Mouse Button Binding",
-  "Message": "IMouseButtonHandler unavailable. Your selected output mode is incompatible",
-  "StackTrace": null,
-  "Level": 3,
-  "Notification": false
-},
-{
-  "Time": "2026-09-22T01:32:26.3890525+03:00",
-  "Group": "Wacom CTL-472",
-  "Message": "Tip Binding: [Mouse Button Binding: Left]@1%",
-  "StackTrace": null,
-  "Level": 1,
-  "Notification": false
-},
-{
-  "Time": "2026-09-22T01:32:26.3901008+03:00",
-  "Group": "Wacom CTL-472",
-  "Message": "Filter Settings Temporal Resampler: (frameShift: 0,6), (followRadius: 0,1), (latency: 0,2), (reverseSmoothing: 0,5), (loggingEnabled: False), (Frequency: 700), (extraFrames: False)",
-  "StackTrace": null,
-  "Level": 1,
-  "Notification": false
-},
-{
-  "Time": "2026-09-22T01:32:26.3901636+03:00",
-  "Group": "Wacom CTL-472",
-  "Message": "Filter Settings Devocub Antichatter: (Latency: 0,2), (AntichatterStrength: 3), (AntichatterMultiplier: 1), (AntichatterOffsetX: 0), (AntichatterOffsetY: 1), (PredictionEnabled: False), (PredictionStrength: 1,1), (PredictionSharpness: 1), (PredictionOffsetX: 3), (PredictionOffsetY: 0,3), (Frequency: 700)",
-  "StackTrace": null,
-  "Level": 1,
-  "Notification": false
-},
-{
-  "Time": "2026-09-22T01:32:26.3901947+03:00",
-  "Group": "Settings",
-  "Message": "Driver is enabled.",
-  "StackTrace": null,
-  "Level": 1,
-  "Notification": false
-},
-{
-  "Time": "2026-09-22T01:32:26.7391939+03:00",
-  "Group": "Wacom CTL-472",
-  "Message": "Output mode: Artist Mode",
-  "StackTrace": null,
-  "Level": 1,
-  "Notification": false
-},
-{
-  "Time": "2026-09-22T01:32:26.7393726+03:00",
-  "Group": "Wacom CTL-472",
-  "Message": "Display area: [3520x1080@<1760  540>:0°],",
-  "StackTrace": null,
-  "Level": 1,
-  "Notification": false
-},
-{
-  "Time": "2026-09-22T01:32:26.7394276+03:00",
-  "Group": "Wacom CTL-472",
-  "Message": "Tablet area: [51x39,805@<118,70927  47,500004>:180°],",
-  "StackTrace": null,
-  "Level": 1,
-  "Notification": false
-},
-{
-  "Time": "2026-09-22T01:32:26.7394493+03:00",
-  "Group": "Wacom CTL-472",
-  "Message": "Clipping: Enabled",
-  "StackTrace": null,
-  "Level": 1,
-  "Notification": false
-},
-{
-  "Time": "2026-09-22T01:32:26.7394711+03:00",
-  "Group": "Wacom CTL-472",
-  "Message": "Ignoring reports outside area: Disabled",
-  "StackTrace": null,
-  "Level": 1,
-  "Notification": false
-},
-{
-  "Time": "2026-09-22T01:32:26.7394877+03:00",
-  "Group": "Wacom CTL-472",
-  "Message": "Pressure: Enabled",
-  "StackTrace": null,
-  "Level": 1,
-  "Notification": false
-},
-{
-  "Time": "2026-09-22T01:32:26.7395698+03:00",
-  "Group": "Wacom CTL-472",
-  "Message": "Tilt: Enabled",
-  "StackTrace": null,
-  "Level": 1,
-  "Notification": false
-},
-{
-  "Time": "2026-09-22T01:32:26.7399389+03:00",
-  "Group": "Mouse Button Binding",
-  "Message": "IMouseButtonHandler unavailable. Your selected output mode is incompatible",
-  "StackTrace": null,
-  "Level": 3,
-  "Notification": false
-},
-{
-  "Time": "2026-09-22T01:32:26.7400072+03:00",
-  "Group": "Wacom CTL-472",
-  "Message": "Tip Binding: [Mouse Button Binding: Left]@1%",
-  "StackTrace": null,
-  "Level": 1,
-  "Notification": false
-},
-{
-  "Time": "2026-09-22T01:32:26.7430857+03:00",
-  "Group": "Wacom CTL-472",
-  "Message": "Filter Settings Temporal Resampler: (frameShift: 0,6), (followRadius: 0,1), (latency: 0,2), (reverseSmoothing: 0,5), (loggingEnabled: False), (Frequency: 700), (extraFrames: False)",
-  "StackTrace": null,
-  "Level": 1,
-  "Notification": false
-},
-{
-  "Time": "2026-09-22T01:32:26.7432381+03:00",
-  "Group": "Wacom CTL-472",
-  "Message": "Filter Settings Devocub Antichatter: (Latency: 0,2), (AntichatterStrength: 3), (AntichatterMultiplier: 1), (AntichatterOffsetX: 0), (AntichatterOffsetY: 1), (PredictionEnabled: False), (PredictionStrength: 1,1), (PredictionSharpness: 1), (PredictionOffsetX: 3), (PredictionOffsetY: 0,3), (Frequency: 700)",
-  "StackTrace": null,
-  "Level": 1,
-  "Notification": false
-},
-{
-  "Time": "2026-09-22T01:32:26.7432931+03:00",
-  "Group": "Settings",
-  "Message": "Driver is enabled.",
-  "StackTrace": null,
-  "Level": 1,
-  "Notification": false
-},
-{
-  "Time": "2026-09-22T02:09:58.2831647+03:00",
-  "Group": "IPC",
-  "Message": "Disconnected from a client.",
+  "Time": "2026-12-06T22:20:34.6479371+03:00",
+  "Group": "signal",
+  "Message": "SIGTERM",
   "StackTrace": null,
   "Level": 0,
   "Notification": false
 },
 {
-  "Time": "2026-09-22T02:10:00.7969421+03:00",
-  "Group": "CancelKeyPressHandler",
-  "Message": "Handling Ctrl+C/SIGINT",
-  "StackTrace": null,
-  "Level": 0,
-  "Notification": false
-},
-{
-  "Time": "2026-09-22T02:10:00.7972985+03:00",
+  "Time": "2026-12-06T22:20:34.648352+03:00",
   "Group": "closeDaemon",
   "Message": "Waiting for daemon to terminate",
   "StackTrace": null,
@@ -3560,7 +3088,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T02:10:00.799417+03:00",
+  "Time": "2026-12-06T22:20:34.7398258+03:00",
   "Group": "IPC",
   "Message": "Connected to a client.",
   "StackTrace": null,
@@ -3568,7 +3096,7 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T02:10:00.8021041+03:00",
+  "Time": "2026-12-06T22:20:34.8055932+03:00",
   "Group": "IPC",
   "Message": "Disconnected from a client.",
   "StackTrace": null,
@@ -3576,17 +3104,9 @@
   "Notification": false
 },
 {
-  "Time": "2026-09-22T02:10:00.802463+03:00",
+  "Time": "2026-12-06T22:20:34.8059946+03:00",
   "Group": "ProgramMain",
   "Message": "Daemon gracefully stopped",
-  "StackTrace": null,
-  "Level": 1,
-  "Notification": false
-},
-{
-  "Time": "2026-09-22T02:10:00.802989+03:00",
-  "Group": "AssemblyLoadContext.Unloading",
-  "Message": "Terminating daemon..",
   "StackTrace": null,
   "Level": 1,
   "Notification": false
