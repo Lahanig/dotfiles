@@ -1,1 +1,2 @@
-CLATodoList
+#!/usr/bin/bash
+exec dt "$@"

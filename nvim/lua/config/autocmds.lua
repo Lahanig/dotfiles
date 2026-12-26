@@ -6,3 +6,18 @@
 --
 -- Or remove existing autocmds by their group name (which is prefixed with `lazyvim_` for the defaults)
 -- e.g. vim.api.nvim_del_augroup_by_name("lazyvim_wrap_spell")
+
+vim.filetype.add({
+  extension = {
+    lua = function(path)
+      local found = vim.fs.find("default.project.json", {
+        path = vim.fs.dirname(path),
+        upward = true,
+      })
+      if #found > 0 then
+        return "luau"
+      end
+      return "lua"
+    end,
+  },
+})

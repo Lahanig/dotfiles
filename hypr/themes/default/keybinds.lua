@@ -5,7 +5,7 @@ local mainMod = "SUPER" -- Sets "Windows" key as main modifier
 local terminal = "kitty"
 --$fileManager = nemo
 local fileManager = "kitty yazi"
-local menu = "wofi --show drun"
+local menu = "wofi --show drun --define=exec_search=true | xargs -r systemd-run --user --scope --"
 local browser = "zen-browser"
 
 -- Example binds, see https://wiki.hyprland.org/Configuring/Binds/ for more
