@@ -10,6 +10,10 @@ echo
 sudo pacman -S network-manager-applet sddm uwsm hyprland webkit2gtk-4.1 lazygit python-pymysql dotnet-runtime webkitgtk-6.0 qt6-webview xdg-desktop-portal xdg-desktop-portal-hyprland xdg-desktop-portal-gtk xdg-desktop-portal-wlr xdg-desktop-portal-kde hyprpaper swaync mpd pamixer quodlibet nvim fish fastfetch ncmpcpp wofi waybar kitty hyprshot resources nemo nemo-fileroller brightnessctl nwg-look code gedit imagemagick swaybg yazi loupe bluez bluez-utils bluez-deprecated-tools blueman polkit-gnome
 sudo pacman -S xdg-desktop-portal-termfilechooser
 
+git clone https://github.com/Lahanig/dartask
+cd dartask
+./build_pkg.sh
+
 sudo systemctl enable bluetooth.service
 
 sudo systemctl enable sddm

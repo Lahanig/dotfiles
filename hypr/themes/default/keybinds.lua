@@ -26,6 +26,13 @@ hl.bind(mainMod .. " + B", hl.dsp.exec_cmd(browser))
 hl.bind(mainMod .. " + F", hl.dsp.window.fullscreen({ mode = "fullscreen", action = "toggle" }))
 hl.bind(mainMod .. " + SHIFT + P", hl.dsp.exec_cmd("hyprshot -m region -o ~/Screenshots"))
 hl.bind("Print", hl.dsp.exec_cmd("hyprshot -m region -o ~/Screenshots"))
+hl.bind(mainMod .. " + J", hl.dsp.exec_cmd("kitty todo -i ls"))
+
+-- hl.bind(
+-- 	mainMod .. " + J",
+-- 	hl.dsp.exec_cmd("kitty -o allow_remote_control=yes sh -c 'kitten @ send-text \"ls\\r\" & exec todo'")
+-- )
+
 -- Move focus with mainMod + arrow keys
 hl.bind(mainMod .. " + left", hl.dsp.focus({ direction = "left" }))
 hl.bind(mainMod .. " + right", hl.dsp.focus({ direction = "right" }))
